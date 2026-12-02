@@ -1,27 +1,24 @@
-# Signal Desk digest, 2026-11-30
+# Signal Desk digest, 2026-12-02
 
 ## Hot accounts
-- **Ocado Technology** (368): Ocado raises bar for in-store online grocery fulfilment: last week’s biggest retail technology plays (2026-11-30); hiring 7 ML/CV roles: Data Engineer 
-- **Wayve** (330): Wayve and Uber launch UK’s first autonomous ride-hailing service (2026-11-18); hiring 33 ML/CV roles: Staff Machine Learning Engineer, Data Curation & Dataset Strategy
-- **Helsing UK** (288): Helsing unveils Clarity, a sovereign software platform for military intelligence (2026-11-11); hiring 10 ML/CV roles: AI Research Engineer - ML & Signal Processing
-- **Humanoid** (250): hiring 9 ML/CV roles: Senior Dev/ML Ops Engineer
+- **Helsing UK** (240): Helsing scales back Plymouth factory after losing out on British navy contract (2026-11-18); hiring 10 ML/CV roles: AI Research Engineer - ML & Signal Processing
 
 ## New signals since yesterday
-- **Ocado Technology**: [funding] Ocado raises bar for in-store online grocery fulfilment: last week’s biggest ret
-- **Wayve**: [news] Wayve | UK Billion-Pound Businesses - Business Leader; [launch] Wayve and Uber launch UK’s first autonomous ride-hailing service - TransportXtra; [news] CoreWeave signs multi-year cloud agreement with Wayve - Data Center Dynamics
-- **Helsing UK**: [news] German Army Tests AI-Powered Loitering Munitions in Lithuania - Israel Defense; [launch] Germany's Helsing to unveil AI-based military software as a rival to Palantir - 
-- **Humanoid**: [paper] ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vi; [paper] Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots; [paper] Control of a Biomimetic Robotic Finger Using Antagonistic Twisted and Coiled Pol
-- **CMR Surgical**: [funding] Stryker invests US$400m in CMR Surgical and secures option to acquire business -; [news] CMR Surgical Chose Agency Over Distribution To Keep Surgeons Close, CEO Says - M; [funding] Stryker Announces $400 Million Investment in CMR Surgical With Option for Full A
-- **Dexory**: [news] Dexory founders say physical AI lags far behind chatbots for lack of robot train; [funding] Dexory - 2026 Funding Rounds & List of Investors - Tracxn
-- **Oxa**: [paper] PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 50; [paper] The Spindle Lidar Codec: Point Cloud Compression for Spinning Lidars; [paper] AutoAlphaBench: Can an Agent Find Alpha that Survives the Future?
-- **Automata**: [news] Mostafa ElSayed - Co-founder and CEO, Automata - yespress.io; [launch] Danaher to Launch AI-Powered Autonomous Research Lab - Healthcare Digital; [launch] Danaher is launching an AI-powered autonomous lab for drug discovery - Quartz
-- **Opteran**: [hn] Cook County [IL] courts shift to paper-only operations due to cyber incident; [hn] What we learned operating auth for 1k APIs; [hn] Serious cyberattack thought backed by wealthy operators
-- **Tharsus**: [hn] Topography of Tharsis Region on Mars
+- **Helsing UK**: [launch] Helsing scales back Plymouth factory after losing out on British navy contract -
+- **Wayve**: [news] Wayve Trains Its AI Driver on CoreWeave Case Study - CoreWeave; [news] Stellantis CEO says Wayve tie-up can cut self-driving costs, development time - ; [news] Can You Invest in Wayve in 2026? Details & Alternatives - The Motley Fool
+- **Dexory**: [news] What peak season reveals about your warehouse data - Logistics Magazine - Austra
+- **CMR Surgical**: [funding] Polarity Surgical nabs $10.5M seed for MRI-guided surgical robot - Dealroom; [funding] Stryker invests $400M in CMR Surgical, gains exclusive U.S. rights By Investing.
+- **Skyports Drone Services**: [launch] Skyports deploys automated BVLOS drones for Australia’s HumeLink power lines pro; [news] Ørsted's Turbine Drone Looks Like a DJI Heavy Lifter the US Taxes 100% - DroneXL; [news] HumeLink West takes drone monitoring to new heights - Energy Magazine
+- **Proximie**: [news] Proximie Expands US Transformation Team With New Leadership as Demand for Surgic; [launch] Burjeel Holdings’ AiMed Solutions and Proximie to co-develop next-generation of 
+- **Opteran**: [hn] Restricting AI agents in mobile operating systems platforms from capturing data; [hn] OnePlus halts operations in USA and Europe; [hn] AI agent bankrupted their operator while trying to scan DN42
+- **Tharsus**: [hn] Northstar: A New Booster Engine with More Thrust and Less Mass; [hn] Tesla unveils 'flying' Roadster with SpaceX thrusters [video]; [hn] NASA Fires Up Powerful Lithium-Fed Thruster for Trips to Mars
+- **Panakeia**: [hn] Live Atomic Spatial Audio; [hn] Ask HN: Do you see a Pancake in the top left menu at Github.com?; [hn] Show HN: Justif – Knuth-Plass justification and microtypography for the web
+- **Dogtooth Technologies**: [hn] mRNA vaccine targeting tick proteins induces tick resistance in guinea pigs
 
 ## Briefs ready
 - Dexory (medium confidence, 2026-10-05)
-- Oxa (medium confidence, 2026-10-06)
 - Proximie (medium confidence, 2026-10-06)
+- Oxa (medium confidence, 2026-10-06)
 - Wootzano (low confidence, 2026-10-05)
 
 Open the desk: https://qaisak.github.io/signal-desk/
