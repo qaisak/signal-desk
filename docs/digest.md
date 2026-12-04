@@ -1,24 +1,21 @@
-# Signal Desk digest, 2026-12-03
+# Signal Desk digest, 2026-12-04
 
 ## Hot accounts
-- **Humanoid** (430): Robotics startup Genesis AI raises $500m backed by Nvidia (2026-11-17); hiring 9 ML/CV roles: Senior Dev/ML Ops Engineer
-- **Helsing UK** (328): Helsing scales back its Plymouth factory after losing the Royal Navy's Atlantic Net contract (2026-11-20); hiring 10 ML/CV roles: AI Research Engineer - ML & Signal Processing
-- **Ocado Technology** (296): Ocado raises bar for in-store online grocery fulfilment: last week’s biggest retail technology plays (2026-11-30); hiring 7 ML/CV roles: Data Engineer 
-- **CMR Surgical** (290): Stryker invests US$400m in CMR Surgical and secures option to acquire business (2026-11-03)
-- **Dexory** (280): Investors have put nearly $12 billion into humanoid robots this year. The makers of a 60-foot warehouse bot say there isn’t enough data (2026-11-30)
-- **Wayve** (270): hiring 32 ML/CV roles: Staff Machine Learning Engineer, Data Curation & Dataset Strategy
+- **Ocado Technology** (368): Ocado raises bar for in-store online grocery fulfilment: last week’s biggest retail technology plays (2026-11-30); hiring 7 ML/CV roles: Data Engineer 
+- **Dexory** (270): Investors have put nearly $12 billion into humanoid robots this year. The makers of a 60-foot warehouse bot say there isn’t enough data (2026-11-30)
+- **Humanoid** (250): hiring 9 ML/CV roles: Senior Dev/ML Ops Engineer
+- **Helsing UK** (216): Helsing unveils Clarity, a sovereign software platform for military intelligence (2026-11-11); hiring 10 ML/CV roles: AI Research Engineer - ML & Signal Processing
 
 ## New signals since yesterday
-- **Humanoid**: [paper] EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying; [paper] SomaWAM: Learning How the Body Meets the World; [paper] Toward Information-Aware and Verifiable Agentic Systems for Software Engineering
-- **Helsing UK**: [news] Government urged to act after Plymouth defence factory blow - Yahoo News UK; [news] Defence Industry: Warning Shots Across Burnham’s Bow? - Defence Eye; [launch] Helsing scales back its Plymouth factory after losing the Royal Navy's Atlantic 
-- **Ocado Technology**: [news] Ocado: A Mix Of High- And Low-Margin Business Segments (OTCMKTS:OCDGF) - Seeking; [funding] Ocado raises bar for in-store online grocery fulfilment: last week’s biggest ret
-- **CMR Surgical**: [news] Fundraising begins to buy surgical robot for children in Bristol - BBC; [launch] £600,000 appeal launched for robotic surgery at Bristol Royal Hospital for Child; [funding] Nelson Advisors: Stryker’s investment in CMR Surgical marks the beginning of an 
-- **Dexory**: [launch] Dexory Introduces Automated Safety Module for Warehouse Risk Detection - Supply ; [news] Warehouse Safety Module - www.mhlnews.com
-- **Wayve**: [news] Wayve | UK Billion-Pound Businesses - Business Leader; [news] Qualcomm takes on Wayve, Chinese rivals with new AI driving platform - Automotiv; [news] CoreWeave signs multi-year cloud agreement with Wayve - Data Center Dynamics
-- **Oxa**: [paper] SpatialDarwin: Harness Evolution for Spatial Reasoning; [paper] Beyond Rational Partners: Aligning with Human Risk-Sensitivity in Human-Autonomy; [paper] Toward Information-Aware and Verifiable Agentic Systems for Software Engineering
-- **Skyports Drone Services**: [paper] Photometric classification and out-of-taxonomy detection of ZTF transients with ; [news] Ørsted and Skyports Trial Heavy Cargo Drones for Turbine Maintenance at Hornsea ; [paper] A data processing pipeline for the WINTER near-infrared surveyor using the $\tex
-- **Extend Robotics**: [paper] RoboColiseum: Co-evolution of Simulation, Evaluation, and Models; [paper] Where to Generate Touch: Do Image Latents Preserve Material Recognition?; [paper] Robotic Boomerang Throwing via Model-Based Release Design
-- **Automata**: [hn] A Better UTF-8 Automaton
+- **Ocado Technology**: [launch] Ocado Retail lines up alongside UK launch partners like Sainsbury's as Meta Muse; [news] Here's why Walmart should pilot Ocado Group's game changing online grocery fulfi; [launch] Ocado Group launches second customer fulfilment centre with AEON in Japan - Reta
+- **Dexory**: [news] Inside Dexory: how its 18 metre robot is transforming warehouse operations - Sta
+- **Humanoid**: [paper] RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos; [paper] Language to Co-Design (L2D): Towards Self Evolving Robots; [paper] RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion
+- **Wayve**: [news] Can You Invest in Wayve in 2026? Details & Alternatives - The Motley Fool
+- **CMR Surgical**: [news] Stryker CEO Kevin Lobo says Stryker won’t build its surgical robots in China ove; [launch] Stryker and CMR Surgical announce strategic alliance to advance robotic-assisted
+- **Oxa**: [paper] LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transfo; [paper] FireAnt: Efficient on-device agentic phone control; [paper] Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Succe
+- **Automata**: [news] Danaher and NVIDIA Partner to Accelerate Autonomous Science - Healthcare Digital
+- **Opteran**: [hn] Evidence of a spying operation by ICE against left-wing social movements
+- **Panakeia**: [hn] Show HN: Justif – Knuth-Plass justification and microtypography for the web
 
 ## Briefs ready
 - Dexory (medium confidence, 2026-10-05)
