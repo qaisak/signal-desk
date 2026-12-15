@@ -34,14 +34,6 @@
    },
    {
     "type": "news",
-    "title": "Warehouse safety needs to move beyond the periodic inspection - Logistics Magazine - Australia",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdG94UVNNSDJEZUxzOEh3b21BdDUzeEhLZ2dqaDVDZFpYcXNSOE9mZlRCQjNnaHJPeUxqRXFUZHNNdWc1ZGFzYmZBR3FBLTVHcF9kUkRPeG1RSkNsaDVHM1Eyc05SWlBGMEplNGZfdngtZDRTdFV2eXpsdmVVZWlDaTdfa2JoNVkwUmVIdFkwS3JzVFpzN2lEYlBQaDZ6anF1bHJCOVNR?oc=5",
-    "date": "2026-12-07",
-    "source": "Logistics Magazine - Australia",
-    "first_seen": "2026-12-08"
-   },
-   {
-    "type": "news",
     "title": "Dexory expands warehouse intelligence and robotics safety capabilities with NVIDIA - Logistics Magazine - Australia",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQWl3WUd6MDNfaW82bDE0RC1wOWlncFlCY19QdUtjREE5b2V6UERVakVWQXBZLXhaN2JGMlBxWmJ4SEczWkFMay14MnlucVA0OW9obUNiVGQ2OW1WVkoxMy1HT3FfeGs3YXNpVWR3YVZMNU8zNGhQdWJtRWlZLV9RWExVVHRBMWpwQ3l3SVBPdERLUlhBa2RtYlhTQkh1SFpPZzJuS2JVWFI3eEVTYnQ3T1NYS2ZEUXJHZm92N2ItVTI0UQ?oc=5",
     "date": "2026-10-27",
@@ -58,6 +50,14 @@
    },
    {
     "type": "news",
+    "title": "Warehouse safety needs to move beyond the periodic inspection - Logistics Magazine - Australia",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdG94UVNNSDJEZUxzOEh3b21BdDUzeEhLZ2dqaDVDZFpYcXNSOE9mZlRCQjNnaHJPeUxqRXFUZHNNdWc1ZGFzYmZBR3FBLTVHcF9kUkRPeG1RSkNsaDVHM1Eyc05SWlBGMEplNGZfdngtZDRTdFV2eXpsdmVVZWlDaTdfa2JoNVkwUmVIdFkwS3JzVFpzN2lEYlBQaDZ6anF1bHJCOVNR?oc=5",
+    "date": "2026-12-07",
+    "source": "Logistics Magazine - Australia",
+    "first_seen": "2026-12-08"
+   },
+   {
+    "type": "news",
     "title": "Warehouse Safety Module - www.mhlnews.com",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeXJvQjFGcjFxUVM1OWFXN3dfM2k4eS1JeURnalR4ajlkZ0tycnlSZWRkWE91TVRvV2NmWHhGUEY5bXFLclo4Z3FZNVFnN0wtek12OWFtWU9sdXN5cmk3dlhabUhWWFVSTnhORWpEQTRxaXZvOTBPRXM1TDlOMmM5ZHo3RQ?oc=5",
     "date": "2026-12-02",
@@ -65,7 +65,7 @@
     "first_seen": "2026-12-07"
    }
   ],
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-15"
  },
  "Oxa": {
   "name": "Oxa",
@@ -86,27 +86,11 @@
   "signals": [
    {
     "type": "launch",
-    "title": "Oxa, DHL and Applied EV advance Heathrow autonomous airside logistics deployment programme - Highways News",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQby1ySGhEVV9ORDgtcy1IMXF6THFpRjZ0V2NidlhfWHRJOXVGaDZwRFRQSjN1V0R2QkZtQllrWm5FTDJ3ckxMYVotTEY5U0lER0hMR0lXbWM3S3B5a1ROZEtIa0I0aklvclM1U0dpazFVYWhUcmxlNzFjdDJPLTNMSTBieWkzbzY2UkZVWEh5d29nZ3h6LWlWOHJ2RXZ1RXE5YkF6Y2drOThrRUpVdm85TDBZNm5Xd2s?oc=5",
-    "date": "2026-12-11",
-    "source": "Highways News",
-    "first_seen": "2026-12-12"
-   },
-   {
-    "type": "news",
-    "title": "DHL advances autonomous baggage handling trials at Heathrow - Zag Daily",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY2ItYmZQb2lfVUxiNTc4VWwtUmMxNWlWaHdfV0tvYmFwRVZqdHJGbXhmY2phME9HRTlEWkJjUHNGWHJCa051NjVLZjY0NjJkOTBlMERYZ0hOckNtR3RrZ2NYSkluZFB1akhvaEl5d3NFNGw4bUlheGEtNWpOSUpYSFYxb3NmRnFoTUt3b0t3Y2FZQUlDWHc?oc=5",
-    "date": "2026-12-11",
-    "source": "Zag Daily",
-    "first_seen": "2026-12-12"
-   },
-   {
-    "type": "news",
-    "title": "DHL, Oxa and Applied EV advance autonomous baggage handling at Heathrow - Robotics & Automation News",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnlZbm5PcVNTVHU0by1rTGJXWnN1UlZCNWxqUWhiOTZsMWJwTjFxUjYyRFdaN2RaMlZ0aGM0NHMySTBMamJCX0tiSmJoMkFfdHdrUEF3U1dhdk5XUVhQRkpBaHhwNEM3N3Z1Q01SWVp3clB5ekRmWGt6am4zSUlNWk1mb3kzeFUyNVlHQjdpcFBlaHFSb1VJdzhLRjdSdUtmZDlRVmFxMURoX3FIY3gzMV9CX2RxMjFMdndTRndnYmhjNElVQ2c?oc=5",
-    "date": "2026-12-11",
-    "source": "Robotics & Automation News",
-    "first_seen": "2026-12-12"
+    "title": "Next stage of DHL autonomous vehicle rollout to take place at Heathrow - Fleet News",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSFhCVEJhNGd2N05ONjF0aXhCdE1wSXhFSUJOOHFLTGRyOHJMaVZKQU44V1BOaHdaU3lLWUo4TU93WFJGQTViandjMGszamdUVnIzTXhBblRWbHY2ODZyYWNEZ0NVS2hwTlB1S3RUc3FPU2NaWHlQa0NXNEJlVG0yYWNrUlRucDFhZHhhYXB2LUVtQUV0MkhJVGJXMXNkbHJ1LWRNbEtR?oc=5",
+    "date": "2026-12-14",
+    "source": "Fleet News",
+    "first_seen": "2026-12-15"
    },
    {
     "type": "news",
@@ -118,19 +102,51 @@
    },
    {
     "type": "news",
-    "title": "VIDEO: Oxa’s NexSys terminal tractor is certified as autonomous mobile machinery - Industrial Vehicle Technology International",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNREd3a3I1VllHVGZiNE1hSUExd1RLVi1zMFpzMElqSFROQzY0Qlo3M05QMlBTbVp2cGF2MmQ0d0VDc19NR1k3MWpuZF93dklHV1V1by1jZUJ3cnJFWm9ZM3pQeEJYY2ctc2I1UlRFekprTi1oOTZQVUZqaXVNc0N3b0NlZGNTWEhyVHYwMm9BcDZVSzZMQ1UtcnYzVEZoZWVmSEF6eHZNMXVIZ0Y2XzRCQjhpUFVBWTY0bG80MFhkQ3lERFlVdzhHWDhpWmw1TlB5?oc=5",
+    "title": "Oxa AI-driven tractor wins EU safety certification - Zag Daily",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUUNBT2syWWtJTWZVZmdGNUktNjV5dWU3YzdIUkpVMXRRZlYwbmtTYXdpSjNvckFBdWNYMmdhZ0dIS2ZLMEQzb1g0VG1tai1LV25UMHJneTluRWtyU0NLMk1LYmlRaEFvczlSOFo2b0czTWp5aGZSdzVIXy04Q05meXBScTJIN3BHaXc?oc=5",
+    "date": "2026-12-09",
+    "source": "Zag Daily",
+    "first_seen": "2026-12-09"
+   },
+   {
+    "type": "news",
+    "title": "Oxa claims a first with autonomous tractor certification - WorldCargo News",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaGVUa1JvdGlWdFVGNGNhLXJxMXA2V0VmQXh2Uk5OT0N4YldJSnRpQ3I1Q254Z1BOMXdrb2RJVVpKSzdJR3pTRlNLejFVaHNHSzRJamc5UWhvbDZNUFBKWlRiR1FqZGRuTEc4Qzl5NnFGbFAtMmN4NFV4MmJHVmRjeFpwWUVYeU0wcWZyT2pQUVBwOUZLMkI3NGJjdDF4c3JRa2lKdFFONVg0d2hiQ19QeF9mamhhbEJpTVFlRDBB?oc=5",
+    "date": "2026-12-09",
+    "source": "WorldCargo News",
+    "first_seen": "2026-12-10"
+   },
+   {
+    "type": "launch",
+    "title": "DHL, Oxa, and Applied EV Advance Autonomous Airside Logistics Deployment Programme at Heathrow - DHL",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMjVGYnFKV081TDBjR2liOGdrX2pYaHlORHhWOWtLUEwzOUF4NjIxQkNxWGlkQXhIZ1dqZ0ItWFNBekI3Q2xxVnVPbWpic2RhZ3VROEdVV1NBdUJGSkl6b2kxN1dpZzI4ZzhPS2gzRFU3dWxIWHRKU1ktUTdGblIzUUVWQWFkODBLT3NCcDZ1RTgzaktQbzJ6a29uSWdhM0FoeTBpbU1LOEVXcll0a0dzRFlyLU1RZURuZC10bmFBQlIzaGJrV0NHenZMVmZab2VqSGNkSV9qY1N3SnpSeVhRZEhmeEZtUzBP?oc=5",
     "date": "2026-12-10",
-    "source": "Industrial Vehicle Technology International",
+    "source": "DHL",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "news",
+    "title": "New autonomous vehicle trials at London’s Heathrow Airport - Airport World",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUlpZdFFRZFp3ZUtoU0xES0VWQ1pJYldwdUVubEVNdndzdldtN2dBM0FWd0NjMVBUTWZBVEc0SnJ4ald4U0RRa0laTG5aMWlwMGpfTjVIUWMxTGluWWRtb1hNZlhYLWVaZ0tQeHhlYkJZR0lpQzhvai12VkRpTlhwMVBSMzhaV1R6Z29QUA?oc=5",
+    "date": "2026-12-10",
+    "source": "Airport World",
     "first_seen": "2026-12-10"
    },
    {
     "type": "news",
-    "title": "Oxa secures EU safety certification for autonomous terminal tractors using Physical AI - Airside International",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOekdRd1NKTFJmRXdEVGlUYmkxLXdrR3VhTldQdXFqbUxuOE1fMmszTDZaNk1RUmtvd1g4bHNDOFptekY4blUtc0lsOXdZSlN6VHpwVTNlbnVEWEhHQnRQZjN1OWtnSjhZSjFxRE5KQ2pvVHhVNkFxUktsZjlza0hlSDJTSldRM3gyLUNDX1ZYWEV6bllyVHA2aFRFMHN3WUJfN0NvTUF5dDJqWmV0blhj?oc=5",
-    "date": "2026-12-08",
-    "source": "Airside International",
-    "first_seen": "2026-12-08"
+    "title": "DHL, Oxa and Applied EV advance autonomous baggage handling at Heathrow - Robotics & Automation News",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnlZbm5PcVNTVHU0by1rTGJXWnN1UlZCNWxqUWhiOTZsMWJwTjFxUjYyRFdaN2RaMlZ0aGM0NHMySTBMamJCX0tiSmJoMkFfdHdrUEF3U1dhdk5XUVhQRkpBaHhwNEM3N3Z1Q01SWVp3clB5ekRmWGt6am4zSUlNWk1mb3kzeFUyNVlHQjdpcFBlaHFSb1VJdzhLRjdSdUtmZDlRVmFxMURoX3FIY3gzMV9CX2RxMjFMdndTRndnYmhjNElVQ2c?oc=5",
+    "date": "2026-12-11",
+    "source": "Robotics & Automation News",
+    "first_seen": "2026-12-12"
+   },
+   {
+    "type": "launch",
+    "title": "DHL Autonomous Vehicle Project Launches at Heathrow Airport - Fuel Cells Works",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOREdOLXlWM2psR3RXdjNCSWdKY2dOM1o0eUY0bHU4OVdpaEhfRHh1Q0NPOGVobVo4SkVSM01GakV1OFJ6cUZzMmpxbF94dC1pTGgxd2k4SWJDYlYwOWFTNTdHbjJvSlFCWXFUTmpDQ3RPVXVuV1k2NVNERFgwbkJaRnhKN3g4d3Itb29tY1BJdWlGSlgzcXV4c05fdGltek9zcVNKTVlxU21UelY3VTFxYQ?oc=5",
+    "date": "2026-12-10",
+    "source": "Fuel Cells Works",
+    "first_seen": "2026-12-12"
    },
    {
     "type": "launch",
@@ -142,43 +158,19 @@
    },
    {
     "type": "news",
-    "title": "Oxa claims a first with autonomous tractor certification - WorldCargo News",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaGVUa1JvdGlWdFVGNGNhLXJxMXA2V0VmQXh2Uk5OT0N4YldJSnRpQ3I1Q254Z1BOMXdrb2RJVVpKSzdJR3pTRlNLejFVaHNHSzRJamc5UWhvbDZNUFBKWlRiR1FqZGRuTEc4Qzl5NnFGbFAtMmN4NFV4MmJHVmRjeFpwWUVYeU0wcWZyT2pQUVBwOUZLMkI3NGJjdDF4c3JRa2lKdFFONVg0d2hiQ19QeF9mamhhbEJpTVFlRDBB?oc=5",
-    "date": "2026-12-09",
-    "source": "WorldCargo News",
-    "first_seen": "2026-12-10"
-   },
-   {
-    "type": "news",
-    "title": "New autonomous vehicle trials at London’s Heathrow Airport - Airport World",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUlpZdFFRZFp3ZUtoU0xES0VWQ1pJYldwdUVubEVNdndzdldtN2dBM0FWd0NjMVBUTWZBVEc0SnJ4ald4U0RRa0laTG5aMWlwMGpfTjVIUWMxTGluWWRtb1hNZlhYLWVaZ0tQeHhlYkJZR0lpQzhvai12VkRpTlhwMVBSMzhaV1R6Z29QUA?oc=5",
-    "date": "2026-12-10",
-    "source": "Airport World",
-    "first_seen": "2026-12-10"
-   },
-   {
-    "type": "launch",
-    "title": "DHL Autonomous Vehicle Project Launches at Heathrow Airport - Fuel Cells Works",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOREdOLXlWM2psR3RXdjNCSWdKY2dOM1o0eUY0bHU4OVdpaEhfRHh1Q0NPOGVobVo4SkVSM01GakV1OFJ6cUZzMmpxbF94dC1pTGgxd2k4SWJDYlYwOWFTNTdHbjJvSlFCWXFUTmpDQ3RPVXVuV1k2NVNERFgwbkJaRnhKN3g4d3Itb29tY1BJdWlGSlgzcXV4c05fdGltek9zcVNKTVlxU21UelY3VTFxYQ?oc=5",
-    "date": "2026-12-10",
-    "source": "Fuel Cells Works",
-    "first_seen": "2026-12-12"
-   },
-   {
-    "type": "news",
-    "title": "Oxa AI-driven tractor wins EU safety certification - Zag Daily",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUUNBT2syWWtJTWZVZmdGNUktNjV5dWU3YzdIUkpVMXRRZlYwbmtTYXdpSjNvckFBdWNYMmdhZ0dIS2ZLMEQzb1g0VG1tai1LV25UMHJneTluRWtyU0NLMk1LYmlRaEFvczlSOFo2b0czTWp5aGZSdzVIXy04Q05meXBScTJIN3BHaXc?oc=5",
-    "date": "2026-12-09",
-    "source": "Zag Daily",
-    "first_seen": "2026-12-09"
-   },
-   {
-    "type": "news",
     "title": "Rolls-Royce veteran to chair autonomous driving leader Oxa - BusinessCloud",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM1dJNFZsTWhqTzcyeE45RU02SGVCVE53Tl9UaHpfMmdqSGtCWG50ZFlCTlJLMlk5Mmx4ZmhhMVFwOE0zWEZVVk1aQXk0MHBxam9ienlLeGFrT0k2V0ZMeFdXYlduMlNfOVVqYlVSeWZ0UjRQeUN2WEdoMmZvUHRhNzFqZUZPSF9rWDJGVGl3VFhIS2o1WGpF?oc=5",
     "date": "2026-11-11",
     "source": "BusinessCloud",
     "first_seen": "2026-12-07"
+   },
+   {
+    "type": "news",
+    "title": "DHL advances autonomous baggage handling trials at Heathrow - Zag Daily",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY2ItYmZQb2lfVUxiNTc4VWwtUmMxNWlWaHdfV0tvYmFwRVZqdHJGbXhmY2phME9HRTlEWkJjUHNGWHJCa051NjVLZjY0NjJkOTBlMERYZ0hOckNtR3RrZ2NYSkluZFB1akhvaEl5d3NFNGw4bUlheGEtNWpOSUpYSFYxb3NmRnFoTUt3b0t3Y2FZQUlDWHc?oc=5",
+    "date": "2026-12-11",
+    "source": "Zag Daily",
+    "first_seen": "2026-12-12"
    },
    {
     "type": "launch",
@@ -190,11 +182,11 @@
    },
    {
     "type": "news",
-    "title": "Oxa gains TÜV SÜD safety certification for autonomous terminal tractor using physical AI - Robotics & Automation News",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQXpTbWsweVhuZU1WTTdZeGxqRlJIUDBkUXRQdC1qZWFsc1YtNWtXT1Jablphcy12NGM3RnNCTGtCRjBwNFhWUlJTeHNiT1ZXc0czeHFicXQ5bU1BcDdDU2s0YzAyWEVWTlg5M3JjM1hMQXlkMEF0U0ZHTUFrbGZ4LWl1TExXRElMNXRSLVgxWGhtNXJ5WEtXUGpiaWdwbGVSV2I1bEQyWEowQldmREM4V3hURUtSR3pqMTk4MUw2UkozRXlGWFVsT0NDNVdrMUFWaEFHMC1PS1lSLXNpbnc?oc=5",
-    "date": "2026-12-08",
-    "source": "Robotics & Automation News",
-    "first_seen": "2026-12-09"
+    "title": "DP World joins Oxa-DFF autonomous logistics venture SHIFFT - Traffic Technology Today",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcnJuRDJpOGExSDJZWFZ5cEE3MzlzOGJMQlNYYmNORUU1ZUFHUk9XeF8yRlF0bnhHeGRIc0UxMzY4MXBjRlNtOC13VTlYdGYtT1hVZWVPOC1yNlBKNjU0UWlpX0xETlVzb0VmYUtvZEpJQkZXYWc1eUhVV0ZnRXVzYkx4TDdIOGpqa2NOMk91XzRvenZidm9XQTVMSzNlZFdHOUozTDBKRWpHVW4yMzFablJYOUx0RjdJd3M3SjhUSERhRkY1?oc=5",
+    "date": "2026-11-09",
+    "source": "Traffic Technology Today",
+    "first_seen": "2026-12-07"
    },
    {
     "type": "news",
@@ -206,22 +198,84 @@
    },
    {
     "type": "news",
-    "title": "DP World joins Oxa-DFF autonomous logistics venture SHIFFT - Traffic Technology Today",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcnJuRDJpOGExSDJZWFZ5cEE3MzlzOGJMQlNYYmNORUU1ZUFHUk9XeF8yRlF0bnhHeGRIc0UxMzY4MXBjRlNtOC13VTlYdGYtT1hVZWVPOC1yNlBKNjU0UWlpX0xETlVzb0VmYUtvZEpJQkZXYWc1eUhVV0ZnRXVzYkx4TDdIOGpqa2NOMk91XzRvenZidm9XQTVMSzNlZFdHOUozTDBKRWpHVW4yMzFablJYOUx0RjdJd3M3SjhUSERhRkY1?oc=5",
-    "date": "2026-11-09",
-    "source": "Traffic Technology Today",
-    "first_seen": "2026-12-07"
-   },
-   {
-    "type": "news",
     "title": "DP World to trial autonomous logistics at Dubai’s Jebel Ali Port - Zag Daily",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQalUzV2pJOVRTaG80ZXJYb0pxV2MwaWVhUlN4cjkwaWxJaHFBVzhBYWtCRnNKMVFZS1M2SkFjanNSQnVtVDY3ekF5QUhhTEtndmNWalFxZWlCR3pQOXd6UktFTGZ2cXFHeDhrX1FhOFE0Z3JWbU9VbEN1ZG1mdkVleTQ4OHR5RlcwTHJzQmFCRHpVcDVuS2tjQ1JGcw?oc=5",
     "date": "2026-11-06",
     "source": "Zag Daily",
     "first_seen": "2026-12-07"
+   },
+   {
+    "type": "paper",
+    "title": "The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks",
+    "url": "https://arxiv.org/abs/2612.19734v1",
+    "date": "2026-12-12",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "Yimao: Goal-Centered Agents for Long-Horizon Tasks in Open Environments",
+    "url": "https://arxiv.org/abs/2612.19732v1",
+    "date": "2026-12-12",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "Communication-Aware Hybrid Quantum--Classical Multi-Agent RL for Self-Adaptive Multi-Source Tracking",
+    "url": "https://arxiv.org/abs/2612.19648v1",
+    "date": "2026-12-12",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "ChassisHarness: Physics-Aware Safe Coordination of Autonomous Driving and Intelligent Chassis",
+    "url": "https://arxiv.org/abs/2612.19520v1",
+    "date": "2026-12-12",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "Turing's Equations are Turing Universal",
+    "url": "https://arxiv.org/abs/2612.19500v1",
+    "date": "2026-12-11",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "A Workforce Agent for Labor Market Question and Answering",
+    "url": "https://arxiv.org/abs/2612.19497v1",
+    "date": "2026-12-11",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "Navigate By Abstraction: Learning Accurate Quadruped Navigation on Rough Terrain",
+    "url": "https://arxiv.org/abs/2612.19473v1",
+    "date": "2026-12-11",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "A Diffusion Method for Nonmonotone General-Sum Games with Population Convergence Analysis",
+    "url": "https://arxiv.org/abs/2612.19386v1",
+    "date": "2026-12-11",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car",
+    "url": "https://arxiv.org/abs/2612.19363v1",
+    "date": "2026-12-11",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "Taming Uncertainty in Critical Scenario Generation for Testing Automated Driving Systems",
+    "url": "https://arxiv.org/abs/2612.19361v1",
+    "date": "2026-12-11",
+    "first_seen": "2026-12-15"
    }
   ],
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-15"
  },
  "Humanoid": {
   "name": "Humanoid",
@@ -353,6 +407,76 @@
     "first_seen": "2026-10-15"
    },
    {
+    "type": "paper",
+    "title": "Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands",
+    "url": "https://arxiv.org/abs/2612.19531v1",
+    "date": "2026-12-12",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "Floating-Base Distillation: Accelerating RL Skill Training over Humanoid Whole-Body Controllers",
+    "url": "https://arxiv.org/abs/2612.19425v1",
+    "date": "2026-12-11",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "VIREO: Visual-Inertial-based Reconstruction with Euclidean-Distance Optimization",
+    "url": "https://arxiv.org/abs/2612.19402v1",
+    "date": "2026-12-11",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "MTC 2.0: An Immersive Data Collection System for Humanoid Tasks in Cluttered Spaces",
+    "url": "https://arxiv.org/abs/2612.19352v1",
+    "date": "2026-12-11",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "3D Value Maps from Human Demonstrations for Learning Scene-Aware Humanoid Locomotion",
+    "url": "https://arxiv.org/abs/2612.19342v1",
+    "date": "2026-12-11",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints",
+    "url": "https://arxiv.org/abs/2612.18951v1",
+    "date": "2026-12-11",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids",
+    "url": "https://arxiv.org/abs/2612.18819v1",
+    "date": "2026-12-11",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "Dynamic Whole-Body Optimization for Humanoid Heavy Lifting: Real-Time Control and Dynamic Retargeting",
+    "url": "https://arxiv.org/abs/2612.18778v1",
+    "date": "2026-12-11",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+    "url": "https://arxiv.org/abs/2612.18668v1",
+    "date": "2026-12-11",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients",
+    "url": "https://arxiv.org/abs/2612.18505v1",
+    "date": "2026-12-11",
+    "first_seen": "2026-12-15"
+   },
+   {
     "type": "hn",
     "title": "UniBLEed: Unauthenticated Root RCE on Any Unitree G1 Humanoid Robot",
     "url": "https://boschko.ca/g1-ble-rce/",
@@ -361,7 +485,7 @@
     "first_seen": "2026-09-20"
    }
   ],
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-15"
  },
  "Wayve": {
   "name": "Wayve",
@@ -390,19 +514,19 @@
    },
    {
     "type": "news",
+    "title": "Wayve | UK Billion-Pound Businesses - Business Leader",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DaXhtUXRWUmtsaTlQcE05RWhBbnB2Z3oyUTltUUFFM2F3LTZjSXY0M0RtclNYajVOVzZEb1hXWTVnb0E4cFJGdlgxbEJ4XzRZTlV1RWlPYw?oc=5",
+    "date": "2026-11-26",
+    "source": "Business Leader",
+    "first_seen": "2026-12-07"
+   },
+   {
+    "type": "news",
     "title": "Valeo and Wayve pair AI driving and parking for automakers - Automotive World",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQXBwQ09pWUUxX1R2S1hCdm5YUjlpODhIbktFcjhOQ09ib1BicWRmd0ItMzB1Q2ZNNG15R0lfb1Y2a3NZYWFEN2RtRUhDU1pIZ0xCb2lvMUlvdDhPalczdHM3Q1RFR21PTWhnYlJxekdybEN0bkNJSnRnMHc1elp5ek1JZ05ZYWZ6ZG1lNGtsQnFCLXp2aW10d0pKMTM?oc=5",
     "date": "2026-12-10",
     "source": "Automotive World",
     "first_seen": "2026-12-10"
-   },
-   {
-    "type": "news",
-    "title": "Valeo and Wayve Partner on Mass-Production AI Driver Assistance Combining Driving and Parking - BigGo Finance",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83Y0lveHRRLVhHV2EyVWVnVjVJN0V5QnhLMzJfci1iM2g1R0otd25VblZDUTI1bFdvckZXMEtWbEdjT3ZocVJXSGZhZVBsX2ExaWpMWlJncnhHWHQxOENPc2poNFU1OXIzbVdOWlFQNHJYZjdxNXc?oc=5",
-    "date": "2026-12-11",
-    "source": "BigGo Finance",
-    "first_seen": "2026-12-12"
    },
    {
     "type": "news",
@@ -414,11 +538,19 @@
    },
    {
     "type": "news",
-    "title": "Valeo and Wayve collaborate on driver assistance and parking software - Just Auto",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGgzTVJnWTBVbWYtbDVXRTJ0MVJXTFcwY2U1dEwwSkJTQUo3QmpmVnNWSGhNUE9mY05tcnBhbGZMRHYwMlhiSzRaTlNBdUpQRk5ibnctUjEyT3dGSVJhc3FQV3RDaGc1N1JUalNLN0pKc3ZXNGxCQjZSdzdLY3V1U1MtQW8?oc=5",
-    "date": "2026-12-10",
-    "source": "Just Auto",
-    "first_seen": "2026-12-10"
+    "title": "AI Startup Wayve is Charting a New Road - J.P. Morgan",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0ya29aQXBDRTd1VWFUMHlSdVNwWmRyQW0zZkExNHdvMVNHUHBkcmVaNm5fNWMwU1VQbDU3YXNkQ3lOYzVVb3VZcmpYVjRUWTNBZ2hTeHFTX0pmUC1sZHUyVURLMmZ2dFJQMXh6U2ZnMTNNdFN1?oc=5",
+    "date": "2026-11-12",
+    "source": "J.P. Morgan",
+    "first_seen": "2026-11-24"
+   },
+   {
+    "type": "news",
+    "title": "Sci-Fi Vertical Series WAYVE 2.0 From Filmmaker Britt Banks Debuts on BLKScript Network - Detroit Free Press",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaGF6N3JmajBuQVFqSjREa0txa3hKOHROQ19PR2wxbGoyanc4bzJhNlpDSkViZWRqcWhaaDJXN09fTnJmOFFaeDNJazk5VFNiSGxmR3RZX3hwSkpPMG0xdmRZekpUZ3dTcFdqVkoySEZHeDVBZVhxazZ4aEk2ZDJQazZTYXlsVllfVjNTUGptZFB1VWFONkd4WGktdU11ZEkxQlYzZ2hrMkNtNEpxR2UwbkJKcFpIY1FBdkJPUE9Ob2hSRmRfOXVhRXZjUEdpYmtZdkJv?oc=5",
+    "date": "2026-12-14",
+    "source": "Detroit Free Press",
+    "first_seen": "2026-12-15"
    },
    {
     "type": "news",
@@ -430,19 +562,11 @@
    },
    {
     "type": "news",
-    "title": "AI Startup Wayve is Charting a New Road - J.P. Morgan",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0ya29aQXBDRTd1VWFUMHlSdVNwWmRyQW0zZkExNHdvMVNHUHBkcmVaNm5fNWMwU1VQbDU3YXNkQ3lOYzVVb3VZcmpYVjRUWTNBZ2hTeHFTX0pmUC1sZHUyVURLMmZ2dFJQMXh6U2ZnMTNNdFN1?oc=5",
-    "date": "2026-11-12",
-    "source": "J.P. Morgan",
-    "first_seen": "2026-11-24"
-   },
-   {
-    "type": "news",
-    "title": "Wayve | UK Billion-Pound Businesses - Business Leader",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DaXhtUXRWUmtsaTlQcE05RWhBbnB2Z3oyUTltUUFFM2F3LTZjSXY0M0RtclNYajVOVzZEb1hXWTVnb0E4cFJGdlgxbEJ4XzRZTlV1RWlPYw?oc=5",
-    "date": "2026-11-26",
-    "source": "Business Leader",
-    "first_seen": "2026-12-07"
+    "title": "Valeo and Wayve Partner on Mass-Production AI Driver Assistance Combining Driving and Parking - BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83Y0lveHRRLVhHV2EyVWVnVjVJN0V5QnhLMzJfci1iM2g1R0otd25VblZDUTI1bFdvckZXMEtWbEdjT3ZocVJXSGZhZVBsX2ExaWpMWlJncnhHWHQxOENPc2poNFU1OXIzbVdOWlFQNHJYZjdxNXc?oc=5",
+    "date": "2026-12-11",
+    "source": "BigGo Finance",
+    "first_seen": "2026-12-12"
    },
    {
     "type": "news",
@@ -454,43 +578,27 @@
    },
    {
     "type": "news",
-    "title": "Valeo, Wayve Collaborate for Parking Software - www.marketscreener.com",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRXIwU0ZtWTJDTjh3azRJZ1dWYmhodmQtNHlmMkJSNWtyRUx5d21jQmVvX2p1OGE1bmt2enpSV3Nzam1iRmNyZzhoZ0RYakN3VkwxbDFNSEc1Nmx5ZWVCTzRaNnhpTGRBbWYteEdNdVRDLUpzUTEtUmpXakN3MWI2SlVuc2dqN21ZY2xJLW1fRmV1ejhHeW1WeWtvLVZDdw?oc=5",
-    "date": "2026-12-10",
-    "source": "www.marketscreener.com",
-    "first_seen": "2026-12-10"
-   },
-   {
-    "type": "launch",
-    "title": "Germany targets faster rollout of autonomous vehicles with draft reforms - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSkVLQkppaWE5MnA5NWoydlVRT240WVgycWJrdHVxUjB1MWdYelIyU3BkMEk3akdjb09vdHJlMmtJZlIyaDFtVnhGSG5lQ3I1WnA1LS1MQ3BUaXFYWDY5NXdzX3VuUHR4U0J6RTFkWThSSnFPVEtDVkk4eEpPUVJqWEJtbzllandYYVJkZ1BibGpfeXh2a1QxZ3VVZ3lrQ041SHNfMDlmdDNPejlwWS1reXpBTmk?oc=5",
-    "date": "2026-12-09",
-    "source": "Reuters",
-    "first_seen": "2026-12-09"
+    "title": "Qualcomm takes on Wayve, Chinese rivals with new AI driving platform - Automotive News",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSmpFQkxRLWs0ZU16X1hveXRWQlJDbnpiZDZoa2FnVDRVYloySE5qSHpGQUNJb2ZEZjFLcGxrRTViWmhYS3pybUp1SHFuZWU4eWNSX0o0REtSa0NVVDJCaTMxRzlKbGhpN0RNRzVUVFhsMmx1RUk4V1dFYzJoSFhvLUZXMWZFM1k?oc=5",
+    "date": "2026-11-19",
+    "source": "Automotive News",
+    "first_seen": "2026-12-07"
    },
    {
     "type": "news",
-    "title": "Valeo partners with Wayve on an AI-based L2++ driving solution - www.marketscreener.com",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOTBldXZqMER1dzJUd21fQ3NfWnRCNkROSWMtWUlmQVRHZTNpVEFDWVNRbTJtSUREczdFQWRkSWtUUU5WcDJnMFhYZ1NSV2xhclpVUFRPSGpCa1dwSzk0NjJEWWcwaWtITExYQW5sTFhuYUV0dUNUcFAzbmxiVkF2dnpqM3ZyZVZuOG1HZ2F0RVdDX1c0UVRnUGRLODZlWHRERlIxV3ZGdmZKU1MtSXZCSC1lbw?oc=5",
+    "title": "Valeo and Wayve collaborate on driver assistance and parking software - Yahoo Autos",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdTFFNHpTWWFtWEZNRE1HblMwYklmUnp2cGYwSG9uc3Z5eEVzVkdSX1UyZmdEaE1PbXFZNEp6UjFqb09ockFldmUtZ1VnMmJvendUUkY3d01HS1VDSVFxYkh6RTBFZ1RabEQ2QlJnTEpPaFdOYnktNkxqaVQ1ekxpdzBEakR6LVJuNmJ4enlZNDg5VU13S1J2NjVISFYtUU0zWm16Mzl1aVNESzdR?oc=5",
     "date": "2026-12-10",
-    "source": "www.marketscreener.com",
-    "first_seen": "2026-12-10"
+    "source": "Yahoo Autos",
+    "first_seen": "2026-12-15"
    },
    {
     "type": "news",
-    "title": "Valeo teams up with Wayve to market an assisted driving and automated parking solution - Idéal Investisseur",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdS03RllaajdTcjg0Nm8wa0g4VFBrN2Eta19ZZ3lXcDRjYzZGdXlTd1ZvSF90Ul9BWUJlTUptb2hqTW1vSTRieloxVDNQVjhkWDg2VWpId0FGVktrUmprem15REZQY1dlakU5ZE92RGJ3UmVVRVQ4dXBFNWdBMWpCM2UwejBCeGtTcXVVTmY3MHh4RTVodkhuSEJ4NEFyc0tJVXBjZk1PYk9nbml5dlJ2RlpESFh6anFuTi02ZDNmTHFOZl9zWGpjSXlpMmdPMEFJekxZdkR3OGxTRFZEbmc?oc=5",
-    "date": "2026-12-10",
-    "source": "Idéal Investisseur",
-    "first_seen": "2026-12-10"
-   },
-   {
-    "type": "launch",
-    "title": "Wayve and Uber launch UK’s first autonomous ride-hailing service - TransportXtra",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUDdTVnF4YV96cXpKenZqNWI3My1XdnZYSnF1cDRTN055TDlOWjlvSnRJbnA5S09JTEZ4VXBkSktMYVVtdWs3RjNzR3Y1eWtGRzlVVWNwVHhzTVBCUHhickhHMFUwNmY5UVpFeWRVMEVEMUFpTy1Sb0xuNEpOZ2FQbW1zVGcydG51WWRvWXg4R2Y4c0JiXzFwZXFzVmhhcnJnU0Itb016MEFWaDVzREtueGVYSVlyOUtGYnRHaDB1SmdILTE1Ul9XQWlB?oc=5",
-    "date": "2026-11-18",
-    "source": "TransportXtra",
-    "first_seen": "2026-12-10"
+    "title": "CoreWeave signs multi-year cloud agreement with Wayve - Data Center Dynamics",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaXMwUFo4UVVsN3BwY0ZQVkllM2duMTB0RzEtdXFJSDQ4OXRaUEZ2Z0hZSEZYTFpPNzVDVmhyXy1kc0dHcHFGMWJmN0dVTnEtNGxmekJOaXNKNU80MDVFdmxUUHdZMUtnN1cwSE1TeUZCajhJRFlOMWFzMGVIZkRmWkswcWdibXFVdXdyZlFLXzJIa3Jja05LZHpfYXAwQQ?oc=5",
+    "date": "2026-11-09",
+    "source": "Data Center Dynamics",
+    "first_seen": "2026-12-15"
    },
    {
     "type": "news",
@@ -502,19 +610,19 @@
    },
    {
     "type": "news",
-    "title": "Valeo and Wayve Partner on Level 2++ Driving and Parking Software - Autocar Professional",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTy1fdS1mQ19XRTQzaElidTg5MkNzS19RQ05DVkt0LVdyRVBpVk9jVEJBX3ViX0U4bU5KckVHY3I3WWtNVUFfcG82VDJJRlRvbmxSUWRlbXc0LU5mOF9kb1FlRGVfaG1OMjB6QkdwRVpfcTk1UTJrSFhJOFZtLTlHR3l4NlplaUhDdE8tZlAxbGpST1VPeDZlWnhKLWV4MDZwaVNn0gGrAUFVX3lxTE5jcmF2ZzBSYTlwU20yOXY0TktFNkc3WDl6RjRQeF8ycXZ0STNheDloT3p3ZG8telhqb09jTFI2WGUyc0FKVXhRY0JSQjZ6TElHYkxWY1l1TERUMC1LV2xnMWZ6LUJTQXZKMHNhMnAwbzNCZFExRGt0Ty1lQS1YUmdzNGJpbjk5dloyUVJiVG5MMmZFUTdKcDlFNjBHMTlZZlhXYzZkZ09SQ011Zw?oc=5",
+    "title": "Valeo, Wayve Collaborate for Parking Software - marketscreener.com",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRXIwU0ZtWTJDTjh3azRJZ1dWYmhodmQtNHlmMkJSNWtyRUx5d21jQmVvX2p1OGE1bmt2enpSV3Nzam1iRmNyZzhoZ0RYakN3VkwxbDFNSEc1Nmx5ZWVCTzRaNnhpTGRBbWYteEdNdVRDLUpzUTEtUmpXakN3MWI2SlVuc2dqN21ZY2xJLW1fRmV1ejhHeW1WeWtvLVZDdw?oc=5",
     "date": "2026-12-10",
-    "source": "Autocar Professional",
+    "source": "marketscreener.com",
     "first_seen": "2026-12-10"
    },
    {
-    "type": "news",
-    "title": "Qualcomm takes on Wayve, Chinese rivals with new AI driving platform - Automotive News",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSmpFQkxRLWs0ZU16X1hveXRWQlJDbnpiZDZoa2FnVDRVYloySE5qSHpGQUNJb2ZEZjFLcGxrRTViWmhYS3pybUp1SHFuZWU4eWNSX0o0REtSa0NVVDJCaTMxRzlKbGhpN0RNRzVUVFhsMmx1RUk4V1dFYzJoSFhvLUZXMWZFM1k?oc=5",
-    "date": "2026-11-19",
-    "source": "Automotive News",
-    "first_seen": "2026-12-07"
+    "type": "launch",
+    "title": "Wayve and Uber launch UK’s first autonomous ride-hailing service - TransportXtra",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUDdTVnF4YV96cXpKenZqNWI3My1XdnZYSnF1cDRTN055TDlOWjlvSnRJbnA5S09JTEZ4VXBkSktMYVVtdWs3RjNzR3Y1eWtGRzlVVWNwVHhzTVBCUHhickhHMFUwNmY5UVpFeWRVMEVEMUFpTy1Sb0xuNEpOZ2FQbW1zVGcydG51WWRvWXg4R2Y4c0JiXzFwZXFzVmhhcnJnU0Itb016MEFWaDVzREtueGVYSVlyOUtGYnRHaDB1SmdILTE1Ul9XQWlB?oc=5",
+    "date": "2026-11-18",
+    "source": "TransportXtra",
+    "first_seen": "2026-12-10"
    },
    {
     "type": "job",
@@ -815,7 +923,7 @@
     "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
     "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
     "date": "2026-12-06",
-    "points": 297,
+    "points": 298,
     "first_seen": "2026-12-07"
    },
    {
@@ -835,7 +943,7 @@
     "first_seen": "2026-12-10"
    }
   ],
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-15"
  },
  "Dogtooth Technologies": {
   "name": "Dogtooth Technologies",
@@ -853,8 +961,17 @@
   "data": "Close-up fruit images in messy lighting needing ripeness and defect labels; small team, no spare labelling capacity",
   "verified": "no",
   "brief": "no",
-  "signals": [],
-  "fetched": "2026-12-12"
+  "signals": [
+   {
+    "type": "hn",
+    "title": "mRNA vaccine targeting tick proteins induces tick resistance in guinea pigs",
+    "url": "https://medicine.yale.edu/news-article/yale-researchers-advance-work-in-diagnosing-and-preventing-tickborne-diseases/",
+    "date": "2026-07-13",
+    "points": 13,
+    "first_seen": "2026-12-15"
+   }
+  ],
+  "fetched": "2026-12-15"
  },
  "Automata": {
   "name": "Automata",
@@ -883,19 +1000,19 @@
    },
    {
     "type": "news",
-    "title": "Danaher and NVIDIA Partner to Accelerate Autonomous Science - Healthcare Digital",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcW5xT0xNSmF5MW9ibHp2T1BrWlUwLWtValNZWXp4NzBWV3VzZlhMMC1KOGZndVdLUXprS29lSUR0Qkhua1pNb3BHeGpMMWtUOVFDeUFKVVpmZWVxZVpKUFhEZVRyQWRyTUNGTnpXTF9JemM3UlNZTUpCdENoaVctM1dHeUN6RnB3dFVMNXM0Wm52S3RyX3MtNUhCRQ?oc=5",
-    "date": "2026-10-18",
-    "source": "Healthcare Digital",
-    "first_seen": "2026-12-04"
-   },
-   {
-    "type": "news",
     "title": "Mostafa ElSayed - Co-founder and CEO, Automata - yespress.io",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1YaUwyV3NNNWpfTUdQR29tVVhMdFdwX0pjVkpSYzhXYkZpcTI4MmFfbmZyS2dJay05aUFXZ2lYWVJGYkRwa1pyTkp6VQ?oc=5",
-    "date": "2026-11-18",
+    "date": "2026-10-22",
     "source": "yespress.io",
     "first_seen": "2026-11-30"
+   },
+   {
+    "type": "funding",
+    "title": "Laboratory Robotics Market to Reach US$5.07 Billion by 2035 as - openPR.com",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTm01cFRxQ0JYN3hxbEJRelBRalpVMHhjb011a2JxUHhYV3RWZS0zQU1BQTE4ZXBsYjl5bE5OTGhCQzZqM2hLVzRtRWFVS1hsQ2RlOFJ2eGlCc2NfM2VjTHBFS3hiR2JHYzM5M3VidEVIVHdQaG0tbjdyMl9qUVNLN2ZiTVFUSjdUSkdfWXAzSkdMSklzUXIzUjUwUk8yM28?oc=5",
+    "date": "2026-12-13",
+    "source": "openPR.com",
+    "first_seen": "2026-12-15"
    },
    {
     "type": "hn",
@@ -903,14 +1020,6 @@
     "url": "https://tekstien-marginaalien-keskus.aalto.fi/residenssi/heikki/blog/004-december-2/",
     "date": "2026-07-03",
     "points": 216,
-    "first_seen": "2026-09-20"
-   },
-   {
-    "type": "hn",
-    "title": "Show HN: High-Res Neural Cellular Automata",
-    "url": "https://cells2pixels.github.io/",
-    "date": "2026-06-17",
-    "points": 208,
     "first_seen": "2026-09-20"
    },
    {
@@ -936,9 +1045,17 @@
     "date": "2026-06-23",
     "points": 88,
     "first_seen": "2026-09-20"
+   },
+   {
+    "type": "hn",
+    "title": "A Better UTF-8 Automaton",
+    "url": "https://orlp.net/blog/utf8-dfa/",
+    "date": "2026-11-30",
+    "points": 58,
+    "first_seen": "2026-12-03"
    }
   ],
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-15"
  },
  "Skyports Drone Services": {
   "name": "Skyports Drone Services",
@@ -958,35 +1075,11 @@
   "brief": "no",
   "signals": [
    {
-    "type": "news",
-    "title": "In pictures: Drones survey HumeLink West transmission project from 350km away - New Civil Engineer",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOFQ5ZE1zdUNNck9SaEZoSk5GOThqU0tMcEUyVElHQWVlNFo0MjEzNjZwbmt1dTZwSWFyRmFIS3p4LVF3cWJQcTR1Q1VaaE1kS3JkUERoT1pUcHhaTmNaaWVUN2d2QVEtS3l0Y2RwZ1JHUHhEYlZOVEtDSTdpZ3IyZWlBQWhseFFZb3Jfb2RPOWExWXJ4X1cwdkRLS0txeTllbTZEM3lQeVJfbzg5WllDS29FVnhyR3ZXNThrMWY0dW9kRk5LZzAw?oc=5",
-    "date": "2026-10-13",
-    "source": "New Civil Engineer",
-    "first_seen": "2026-12-12"
-   },
-   {
-    "type": "news",
-    "title": "Skyports Drone Services supports one of Australia’s largest transmission projects, HumeLink West, with automated BVLOS “drone-in-a-box” surveying - AUVSI",
-    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdUdDZnJlMlRkNXU5cUI2RzFGajhuSmU0OWx4UHBZblkxTm9tVkNOdXhESnY5dzFaSTNsWi1PYnZ5VnZtQlprNTdEckwxRk0taFpyXzJXcy01Y0dYU3pkSUFIUDdXYkxhb3NwcHhHeW5GbmFnV29wMnM5djlTSnJpV3dPLUg4Wnk1Qk45YXNOQ25hNHpXNHJHZGVRUU1TTHg3T1FQWmxoSzlIdmFIZ2NDeHNaSWR6aFFsTktLVGx2ZE1ONlRYOExMZk15LUsxbjRoeGFZeEpqdnlrVGdoSGpwUEFVTkVsQnVqZ201QzFETVh0ZVBrSUkwWjBEMno?oc=5",
-    "date": "2026-10-13",
-    "source": "AUVSI",
-    "first_seen": "2026-12-12"
-   },
-   {
     "type": "launch",
     "title": "Skyports deploys BVLOS drones to monitor power project - The Engineer",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY2k2cDU3YU1HalFkdUZWejJEZ0hBQ25ncUxudUYxQUhDSWJkVzFseGJtN2NaY09hX2FQS2F1NEZmd05tWmZpT3ZyU1hRNzd3TDZxR1NoU24wc0d3OGJzbklsekRZXzNPMnlTZDRQQjlwTWhhY0FnRzIxZ08zckpZVnJwUExVU3dCOURyX2hsQXgtTmFYa2lncElYTjUxZw?oc=5",
     "date": "2026-10-19",
     "source": "The Engineer",
-    "first_seen": "2026-12-12"
-   },
-   {
-    "type": "news",
-    "title": "Automated BVLOS Drone Surveys Take on Major Infrastructure Project in Australia - Dronelife",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53cnR3UkhnUnRobjBwczlkZWhkaVhVWm9yV0lzMFRQSHVMX2xnWHVMNkpuWDY1YktmaFRrT1BMN1NpandEWjRzb002ek1QWGQ4Q1VjOUFJQXJ2Mmc1NHR4VGF6QVZuUUUwS1hZb1ZhU190dUUwNHMyT3AzSkM3Zw?oc=5",
-    "date": "2026-10-15",
-    "source": "Dronelife",
     "first_seen": "2026-12-12"
    },
    {
@@ -999,11 +1092,33 @@
    },
    {
     "type": "news",
+    "title": "Michigan's $512,168 Drone Grant Flew Mail to Great Lakes Freighters - DroneXL",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXg1X3JRU3VMMkNGMUtuaUVtTWNwN0owUVpUdks0QlVURXg5Nkh4UTJJR2IwXzI5ZUc4dTJZbDVYM25NeDNfTkpwVTB0UFVPMTVWR0hvWnFxdHNPakFNNVdSQ1RFeEZFRlZNakFwQkk0N3oxMXktMXUtczNjRV9CNjNuanZrZmQ3d004bFg3QllBYnlVX1VrbFl2VWx5U1RWMUE?oc=5",
+    "date": "2026-11-26",
+    "source": "DroneXL",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "news",
     "title": "HumeLink West takes drone monitoring to new heights - Energy Magazine",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVV9IQkVPVHRneU40b1dUWVdhWlRrMmRxTXZsZlJSTHJIRG1pYkRMUE13TXRoQWw3TUYwYUxyeklDNS1pYy1YUXRFVC1TckdLRXNhd3BNb3NwZXprNUJleHBEN2FhRjZZa1A3VzZuVld1LVVBb1JaQkFoTmtjMlczTGJRZVRMZG1PLUE3cmxBUQ?oc=5",
     "date": "2026-10-19",
     "source": "Energy Magazine",
     "first_seen": "2026-12-12"
+   },
+   {
+    "type": "paper",
+    "title": "Photometric classification and out-of-taxonomy detection of ZTF transients with FLARE",
+    "url": "https://arxiv.org/abs/2610.30656v1",
+    "date": "2026-10-22",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "A data processing pipeline for the WINTER near-infrared surveyor using the $\\texttt{mirar}$ framework",
+    "url": "https://arxiv.org/abs/2609.10675v1",
+    "date": "2026-09-09",
+    "first_seen": "2026-12-15"
    },
    {
     "type": "hn",
@@ -1046,7 +1161,7 @@
     "first_seen": "2026-11-12"
    }
   ],
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-15"
  },
  "CMR Surgical": {
   "name": "CMR Surgical",
@@ -1075,14 +1190,6 @@
    },
    {
     "type": "funding",
-    "title": "Stryker bets big on robot surgery, backing CMR Surgical in $400m deal - BioXconomy",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMU5tYnpQRXp6a3ZMaVEzSnZsTlgwM2h4OXZqM210ZVN6NHFlMlJpRXV2TFY0ZFNsU21ockloRnNVaDc2aGppaGNYQW1LLWZ3Mk5mNGNKRHYyTlRadFFxbFlKZWJoQnpmNnJsRnl0Qi1neTJFc2RlMTZIMUtmaWMxWFp4NVVyZHVULWRTdnhxdTFFdWZ6aUpROWg1OENlVWdJVDZKTjl2RTU?oc=5",
-    "date": "2026-10-14",
-    "source": "BioXconomy",
-    "first_seen": "2026-11-27"
-   },
-   {
-    "type": "funding",
     "title": "Stryker invests US$400m in CMR Surgical and secures option to acquire business - Pharmafile",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSk9wUkZNZEJQM0ItaHdvZ0dqdnRzNl84dUVsZHV0eTUtcUtQTU5SbzdNcGxYRUU3SGRDdVpUYmU5YVRxSFFwWUUwamdJM0R2NU90TVJ6RXcyT1RtMXowcW0yd20xdW1fM3AzUnBNakdJdUNSZ2g0cVdhdjZmcmVJS0xLeUtHbFZlUG1TeFZUYTd4NzFiOS1SMWt6TE4zSjNHbWlpQmN6OWJrdw?oc=5",
     "date": "2026-11-03",
@@ -1091,58 +1198,10 @@
    },
    {
     "type": "funding",
-    "title": "CMR Surgical strikes £300m investment deal - BusinessCloud",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcV9sQXkyanJ0Ym41a1VPbS11UmlBa2xhdm82OWswWUhNWlZvRDBwVTc5TVVwclVnd0JLekJlUm5sYW9DRkZHTWo5R2kxVnUwMnZRYlZTUHBuTEpyQTMwd3d0U3U3bG1nSWRma2l0ZWx5b2ZrZnhKX1M0YVpYV0ZwWA?oc=5",
-    "date": "2026-10-13",
-    "source": "BusinessCloud",
-    "first_seen": "2026-10-13"
-   },
-   {
-    "type": "funding",
-    "title": "UK: Stryker takes US$400m stake in CMR Surgical with option to acquire outright - Investors in Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOElicS1UVGJrWnZJbzcwZ2U5T1FMTFJLVG1EcEJ2VEhKOEdSVWY4RHRVUlZxTmhHaURkUmR1NThGeDVHdXluTnhQUDZXZTNNc3l6c1A5R3liR2hKbGtfb0cwa3VRWVNYSlc5SlY5TXhDS05JOWM2ZXpBUVVKQ0w3N3hhdWo5aGpSTW9SVi1zQWNRa19yUlFHWDIxTkk0ZnZjeXJFY2tJZm9YWGVUazJnYkRZeGNRS2tUblpEcjYzSUR1UWI0enRrMEw1SkdHQm9RODU4Y3hn?oc=5",
-    "date": "2026-10-13",
-    "source": "Investors in Healthcare",
-    "first_seen": "2026-11-02"
-   },
-   {
-    "type": "funding",
-    "title": "Nelson Advisors: Stryker’s investment in CMR Surgical marks the beginning of an era of multi platform competition in soft tissue robotic surgery - https://www.healthcare.digital/",
+    "title": "Nelson Advisors: Stryker’s investment in CMR Surgical marks the beginning of an era of multi platform competition in soft tissue robotic surgery - healthcare.digital",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUFV0OXVmb1hUcy1KQ0Y4TlVpTEM1ejZQSlIwYm1tWnhGWnNlamhFRFJ2eDVJc3NqV21OUmxQNTdOUm0tM2NBdFoyRUVGajhxYVpWT0lJV0FjR2NTbjlNejRMaGZ4VV9SUlhHdWRfME5XbmFHSEN3WmFRWjNET3FLSk1Edy04UDBZTTFXWk5CT0JUbWhtUEJLeTA4UHBGT0VmNVFmdnBaYkhOdDRPUGZEazdXTXpLWnZvVWp2NWdDNjZnWjFMbWQ3QnJ3NnRKRTRlUHljYkdlREZ5Zw?oc=5",
     "date": "2026-10-19",
-    "source": "https://www.healthcare.digital/",
-    "first_seen": "2026-12-07"
-   },
-   {
-    "type": "news",
-    "title": "Stryker pens deal with CMR Surgical to advance robotic-assisted surgery - Fierce Biotech",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNThYWXRTOHlvRy1oYUdhdnZBb3pBcmpUczFCMjY3MTU5alpyb0RrRndhVmVYendTaW13NzFhYzVFdGlsaFY0TjRibHFQcjNlcExTMWFodWNaaV91WTNLSHR3VjhIRVgtNWNRUWhSazJFbFV4bFlIcWdURkRfRk81MTBNMHl0bDlOUmlqSWgwQWtlZkZjcDVnY2hTV1FDeG1ZVzJv?oc=5",
-    "date": "2026-10-13",
-    "source": "Fierce Biotech",
-    "first_seen": "2026-10-15"
-   },
-   {
-    "type": "funding",
-    "title": "Stryker dives into soft-tissue robotics with $400M play for CMR Surgical’s Versius - MassDevice",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLUpfV2hucVJKZUJUaXZCQVVEanl5ODlnQmRSQWZ1aVhHbUMzdW1acmtKU3kwb0syc3RmMlVkRHRoU3hsN2hiTjh2ZkJZUzIyOHlOSEhFem1yNUw0YVIxX0NtYzJpYTVvSkZKb18zZjJtTUExZ21HVjZjS21ndEt4cDRDYmE2b05rZ3l3NEExd2tsVjdHM0xMRDFVOHNjb1ExWk5JekhJQktDV0JT?oc=5",
-    "date": "2026-10-13",
-    "source": "MassDevice",
-    "first_seen": "2026-10-13"
-   },
-   {
-    "type": "funding",
-    "title": "Stryker invests $400M into CMR Surgical - The Robot Report",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sZEc1N01zYnh6MzFJWm5kdTZGNFRVLVFWcnlCMGh1QWJuM25NeVF4ZkdONlE1RjdwdU5hZjNlOEk5VHZaMWtZeEdraHNyanFfZHkxYzZZcnFfZ3BWcFZMMC1IcEtoZEtSRWs0dHM0VHVnekh6dkpYcW5B?oc=5",
-    "date": "2026-10-15",
-    "source": "The Robot Report",
-    "first_seen": "2026-10-16"
-   },
-   {
-    "type": "news",
-    "title": "Top surgical robotics news in the second half of 2026 - MedTech Dive",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMmFkV2ZHUmhzSEE1VGpaWTVqTEJUQzNscW9UcUVDeDh3ZjhCZ2hWR183SktLeFJrRUlENXBnT3Q2N041YVhNSXRTOFppOUw0UXVHTEpKbkV6SmUwWHdVSHZwd2N0Njg2OWRqczRHenl5Z1VIcjRlbHJpUm1lMmowNko5M1NUTDNRMzU2Z1VUUE84X3ZyNUlVbk5R?oc=5",
-    "date": "2026-12-07",
-    "source": "MedTech Dive",
+    "source": "healthcare.digital",
     "first_seen": "2026-12-07"
    },
    {
@@ -1154,20 +1213,12 @@
     "first_seen": "2026-12-07"
    },
    {
-    "type": "launch",
-    "title": "CMR Surgical CEO outlines the path forward for Stryker’s robotics partnership - MassDevice",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEtYSnE4RVYzQXFHMDAyNjBLa3ZYMDlBUEg0eUQ2cmZnTGVVWk8xVE9zSWRMNHBXN1lqd2Zvd0oxTm1jZURqYlVYbkNvVXZQbW9tVUdDZndyUUpZb0tXSHhuYm5QaGJNSGdpb1dIS3I5YU5tUTltbTV6MFQ5NENxcW10aUR3ald2OFZjRHVFRUdsSlRnS3VteXhnTEV6bXhIekRvWll0MA?oc=5",
-    "date": "2026-10-15",
-    "source": "MassDevice",
+    "type": "news",
+    "title": "Top surgical robotics news in the second half of 2026 - MedTech Dive",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMmFkV2ZHUmhzSEE1VGpaWTVqTEJUQzNscW9UcUVDeDh3ZjhCZ2hWR183SktLeFJrRUlENXBnT3Q2N041YVhNSXRTOFppOUw0UXVHTEpKbkV6SmUwWHdVSHZwd2N0Njg2OWRqczRHenl5Z1VIcjRlbHJpUm1lMmowNko5M1NUTDNRMzU2Z1VUUE84X3ZyNUlVbk5R?oc=5",
+    "date": "2026-12-07",
+    "source": "MedTech Dive",
     "first_seen": "2026-12-07"
-   },
-   {
-    "type": "funding",
-    "title": "Stryker’s $400M Funding In CMR Surgical ‘Gives It Another Potential Growth Vertical,’ Analysts Say - Medtech Insight",
-    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPOGVzNy1kcW53WjM3SHFEdzZjS1JvWnFNUmtQZ240OGpqMHJVUHItRDlNVTVUd3JWWXVwNlI3dWd0azBHNG82ODNMXzhoQXZjR2dSSVhHSDdCMDhQNm5MWFd3V3ZGLVVqY0UzRTVuT1lqUmQyRlRXMXRNbTlMVHJULWgwTm1aVXRMWVVHRzMzQXNWYlZuWEdXYmtfeGhBSWNjdDF5YnFoWTFnZjYzQUdodGNSV0dkdGZXN3dBbXJVblU3RXFxUkFpM3JFenB5bmRZbEJ3X211aEtWQnpTM2RiQ0o3cm03RFpfbFNlaGZZYzQ2ZTRQWmU3WlVBYmU4M0FVREQzcFJDUFlrbnk4aDJz?oc=5",
-    "date": "2026-10-15",
-    "source": "Medtech Insight",
-    "first_seen": "2026-12-08"
    },
    {
     "type": "funding",
@@ -1178,15 +1229,36 @@
     "first_seen": "2026-12-03"
    },
    {
-    "type": "funding",
-    "title": "Stryker to invest $400 million in CMR Surgical, secure option for full acquisition - DOTmed",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EQWFMVjM1N25JUXRTdUdwd25Jc19tNHJfeTVzT3UwdDlVZ0MwSXF3dXZWNmE3QnUxOEJrOVo0RTJNOXE3QVFvWnFQcDhQODRS?oc=5",
-    "date": "2026-10-14",
-    "source": "DOTmed",
-    "first_seen": "2026-12-07"
+    "type": "news",
+    "title": "A surgical robot maker's U.S. sales would go through Stryker under the new alliance. - StockTitan",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZWdUdEktTVc0SmU4MVZqRy1DaEZlS2QxUTloUEw5VW9NT2JWODdZSmNzQ0tYV2NUZWlhMnJFcnk1aVdoVEJyQjFZVmU5a2w5c29YNGp1NlVCN2Z2Z1BHb09BbW5zeHgydTV6RWhwM2Rja1lFVHc4S0lmUTNWTnpsLUFPWWx6dG5KZDVOY0dzVUhmNHBqTEZxMmNPU2NvTWtsSXpRUmFkOGNKcHlFVHhTUEF3M0otUU5z?oc=5",
+    "date": "2026-12-10",
+    "source": "StockTitan",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "Surgical Master Console Using General-Purpose Robot Arms and a Separable Articulated Distal Interface: Porcine In-Vivo Evaluation",
+    "url": "https://arxiv.org/abs/2609.37455v1",
+    "date": "2026-09-27",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "NVIDIA Cosmos-H-Dreams: Real-Time Generative Physics Simulation for Surgical Robotics",
+    "url": "https://arxiv.org/abs/2608.24199v2",
+    "date": "2026-08-25",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "paper",
+    "title": "Open-H-Embodiment: A Large-Scale Dataset for Enabling Foundation Models in Medical Robotics",
+    "url": "https://arxiv.org/abs/2604.21017v3",
+    "date": "2026-04-22",
+    "first_seen": "2026-12-15"
    }
   ],
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-15"
  },
  "Kheiron Medical": {
   "name": "Kheiron Medical",
@@ -1223,14 +1295,6 @@
    },
    {
     "type": "hn",
-    "title": "Show HN: KeronisEngine – C++20 trading engine for equities, crypto, Polymarket",
-    "url": "https://github.com/JNeuvonen/keronisengine",
-    "date": "2026-12-07",
-    "points": 2,
-    "first_seen": "2026-12-12"
-   },
-   {
-    "type": "hn",
     "title": "Show HN: Resolving the black hole singularity with a pure-P(X) khronon bounce",
     "url": "https://cwtractors.com",
     "date": "2026-11-26",
@@ -1239,14 +1303,22 @@
    },
    {
     "type": "hn",
-    "title": "After Parallel Turbo, Keiro launches $0.10/1K web search",
-    "url": "https://keirolabs.cloud/bench/keiro-lite-vs-parallel-turbo",
-    "date": "2026-07-24",
-    "points": 2,
-    "first_seen": "2026-12-12"
+    "title": "From Portability to Conformance: A New Chapter for Layered Vulkan on Apple",
+    "url": "https://www.khronos.org/blog/from-portability-to-conformance-a-new-chapter-for-layered-vulkan-on-apple",
+    "date": "2026-11-25",
+    "points": 4,
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "hn",
+    "title": "MoltenVK (Vulkan on Metal) was deprecated in favor of KosmicKrisp",
+    "url": "https://github.com/KhronosGroup/MoltenVK",
+    "date": "2026-10-25",
+    "points": 3,
+    "first_seen": "2026-12-15"
    }
   ],
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-15"
  },
  "Opteran": {
   "name": "Opteran",
@@ -1286,7 +1358,7 @@
     "title": "Google Play Integrity locks out alternative operating systems",
     "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
     "date": "2026-12-05",
-    "points": 892,
+    "points": 893,
     "first_seen": "2026-12-07"
    },
    {
@@ -1306,7 +1378,7 @@
     "first_seen": "2026-12-10"
    }
   ],
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-15"
  },
  "Tharsus": {
   "name": "Tharsus",
@@ -1343,30 +1415,30 @@
    },
    {
     "type": "hn",
-    "title": "AI Can't Recreate the Thrust Game (But It Can Help You Understand It)",
-    "url": "https://www.jamesdrandall.com/posts/thrust_ai_powered_software_archaeology/",
-    "date": "2026-07-10",
-    "points": 52,
-    "first_seen": "2026-12-12"
+    "title": "Northstar: A New Booster Engine with More Thrust and Less Mass",
+    "url": "https://www.blueorigin.com/news/introducing-northstar-new-booster-engine",
+    "date": "2026-11-06",
+    "points": 22,
+    "first_seen": "2026-12-15"
    },
    {
     "type": "hn",
-    "title": "NASA Fires Up Powerful Lithium-Fed Thruster for Trips to Mars",
-    "url": "https://www.nasa.gov/missions/tech-demonstration/nasa-fires-up-powerful-lithium-fed-thruster-for-trips-to-mars/",
-    "date": "2026-08-10",
-    "points": 10,
-    "first_seen": "2026-12-12"
-   },
-   {
-    "type": "hn",
-    "title": "Acceleration without fuel: superconducting thruster uses Earth's magnetic field",
+    "title": "'Acceleration without fuel:' superconducting thruster in first orbital test",
     "url": "https://www.space.com/technology/acceleration-without-fuel-revolutionary-superconducting-thruster-harnesses-earths-magnetic-field-in-1st-orbital-test",
-    "date": "2026-07-07",
-    "points": 10,
+    "date": "2026-07-08",
+    "points": 5,
     "first_seen": "2026-12-12"
+   },
+   {
+    "type": "hn",
+    "title": "Zinc Propellant Hall-Effect Thruster Fires in Space – Muon Space",
+    "url": "https://www.muonspace.com/muon-space-achieves-world-first-zinc-propellant-hall-effect-thruster-successfully-fires-in-space/",
+    "date": "2026-12-09",
+    "points": 3,
+    "first_seen": "2026-12-15"
    }
   ],
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-15"
  },
  "Extend Robotics": {
   "name": "Extend Robotics",
@@ -1464,7 +1536,7 @@
     "first_seen": "2026-10-05"
    }
   ],
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-15"
  },
  "Proximie": {
   "name": "Proximie",
@@ -1484,19 +1556,59 @@
   "brief": "yes",
   "signals": [
    {
+    "type": "news",
+    "title": "THE BIG INTERVIEW: Work smarter, not harder - Healthcare Management Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04UTlXQThJd0tsVzJ4YXBRM0VKenBjUXVxaWIzenN5WnNiNFZ6bjZqMTA3QlBCUzZia21Nc1Q5YTBQYWc0LWhPcE1QVWd6LTJ2NTRsYTJuSVVraDBLV1p1czBSbTFJLVhSb0dZZnpGNFR2QTI0a0xwTHJn?oc=5",
+    "date": "2026-10-19",
+    "source": "Healthcare Management Magazine",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "news",
+    "title": "Nadine Hachach-Haram - yespress.io",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VWGRkaE1oUGp3RkdVMDlhbDl1X1V2a19JbVRHdkIwcTBXMllEcGZSSWpGQ09TenY1YTYzYWd2WjVTamNkbE1tcDdzTW1pM2dpbkE?oc=5",
+    "date": "2026-11-28",
+    "source": "yespress.io",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "news",
+    "title": "M42’s Healthpoint, Proximie partner to bring AI technology to operating rooms - wam.ae",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ3dlUV9QWEhTLTdURk9GRVhkR2U5V2hDc0JpTGphWDhzWkFJS2VOV0d0TGM5MTZxMGh4bmJMNzJ0Wll1Zk8wbXFQVEd5NExhOGw4R243aHFuZFFqS2hQbDQ4RFNyOGFuRENiWXltSHVpRWxsa3dxWG03dndyUW5UN0dXeE1lbXE2dkhDN1laSQ?oc=5",
+    "date": "2026-10-23",
+    "source": "wam.ae",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "news",
+    "title": "Proximie - Connected operating room software - yespress.io",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9lU256ZzNhVzVkUV9pTGxxS2pPZEF6SXV5UkR6Nk1SRkVISzY1bEJNNDhhaV9iVVYtM19UNzVDV1pZdw?oc=5",
+    "date": "2026-11-22",
+    "source": "yespress.io",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "news",
+    "title": "Proximie Expands US Transformation Team With New Leadership as Demand for Surgical Intelligence Grows - Business Wire",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS183NFR1NmItZzBDa0FDTER5SjFIanVMdTQxM1N0SDVRQzdQMjVhdVgtNktmZFhfdWJRVHMtNF9SYS1zbHZsZUFYM3EtWS1iYWVoSWQzb2FPS2FTSlFyelJ4SE0xYy1GSU5SZk9maUpIM3BCektJbzlYOHNJMzgtY2toM0oycWdZZGpjbGw5a19vbFI0RlJVenhkby1wZDFFejV6ZEU1c0xGNmlRdlZ5cjk0X1FaaVAxamdQWk5IZ2dWcklMcTNKSlZYV0NoYzVRV21nY1hxdTRFYmZGTjFyZjJvWjNBRUQwcVBTVW9UYw?oc=5",
+    "date": "2026-11-16",
+    "source": "Business Wire",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "news",
+    "title": "Burjeel Holdings, Proximie collaborate to develop AI-powered operating rooms - www.wam.ae",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa0ZDSUNiVGZmWWtudWQ2OEhtcGlTaE5MVmhQQVZqU0pfYjVrenptRVBOSWNpcG1wNlc3dVZ6cTRpRHFzOFlIUkcxeTlxQ0pwal96bW5Ya0ZGWlpJMThrUWpWczJkakRudzJYdk5iU1h3c3J1SzJMU0d1VGFMSGpWRVRBRzJlZUc4TUNn?oc=5",
+    "date": "2026-10-22",
+    "source": "www.wam.ae",
+    "first_seen": "2026-12-15"
+   },
+   {
     "type": "hn",
     "title": "Hover Proximity Using Modern CSS",
     "url": "https://blog.master.dev/hover-proximity-using-modern-css/",
     "date": "2026-08-26",
     "points": 17,
-    "first_seen": "2026-09-20"
-   },
-   {
-    "type": "hn",
-    "title": "\"polarization\" might, in part, be a proximity issue",
-    "url": "https://justinjackson.ca/communication",
-    "date": "2026-06-17",
-    "points": 5,
     "first_seen": "2026-09-20"
    },
    {
@@ -1522,9 +1634,17 @@
     "date": "2026-11-03",
     "points": 3,
     "first_seen": "2026-11-03"
+   },
+   {
+    "type": "hn",
+    "title": "Show HN: Nearline, a proximity based social media",
+    "url": "https://nearline.sxm.li/",
+    "date": "2026-10-07",
+    "points": 2,
+    "first_seen": "2026-12-15"
    }
   ],
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-15"
  },
  "Perceptual Robotics": {
   "name": "Perceptual Robotics",
@@ -1543,7 +1663,7 @@
   "verified": "yes",
   "brief": "no",
   "signals": [],
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-15"
  },
  "Muddy Machines": {
   "name": "Muddy Machines",
@@ -1562,7 +1682,7 @@
   "verified": "no",
   "brief": "no",
   "signals": [],
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-15"
  },
  "Ocado Technology": {
   "name": "Ocado Technology",
@@ -1583,19 +1703,11 @@
   "signals": [
    {
     "type": "news",
-    "title": "Ocado renews agreement with Marks & Spencer following dropped legal battle - Insider Media Ltd",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaDhiT3JyUldxb0FMUjRGa2RmUXhHUFAxUjJpV0Noa1NZZWh0VGJMem95UEFCWmI2dE54eWZlSFQ4VTZUdUV3eXU3NFdnTElPazFCSXExTFBadXVfamdQRk1MY3QzVmk5ZXpWUTJ6MVVubUZnS0ZDSFZyalFMQThXemItSGJHQ2wzRFZIZVRycnE5WTF4ejdYMDdrZmVfdVNSYmNQN2FHWlpTUU1rOWRrNzBLbURVZw?oc=5",
-    "date": "2026-12-11",
-    "source": "Insider Media Ltd",
-    "first_seen": "2026-12-12"
-   },
-   {
-    "type": "funding",
-    "title": "M&S and Ocado strike new partnership after ending £190m payment dispute - London Evening Standard",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa3RrRXY5LXVzaW1qVlpJYTNjcmlVZzVVV00tYTFET2ZyWV9DVUVval9fV2VIVXhfVlVpcmQ0c2p3Z1czcGJSLTNfVmllVEpLSmJUS1RtUFhMbDkwbkhsY0w2WXBqaDJmbThjeEJIX05NcGFDRVU2bVZrWDM4NFBwY3o0ZXdGSTgzREhJY0hkelVFdW8xV3pkQW5HU3gyMjRsRVMwaGVlOXZFcnFsTVFrRzFSNFU?oc=5",
-    "date": "2026-12-11",
-    "source": "London Evening Standard",
-    "first_seen": "2026-12-10"
+    "title": "Ocado Group and M&S shake hands on new Merseyside CFC: last week’s biggest retail technology plays - Retail Technology Innovation Hub",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdllOOXh6TUlOQWo4T0xiTng2UTZnOHBwODdNcjVQUTVUUDJDdVNrRTRyQjFGcmVlR0FWTUUxRVBGeDdYX2ppX01iRmNTeGVvSDA4aVpoMmdPWW00V3RGSU9aQnYteGc2Ml9GbTVwOTZ0RktPaFF4NVBBa201TFAxV0VMUUl6VHpmRVpJQkhDdFZVakVFZUxtZ2lYZ052STVvUXRCa3prbEdwTVdrRGtQeFlOZTBDRlRwTm5WRW5UbmF4QTVKN1dCU1pHY2M1aXZBUmVzc2I1bGIxQzRERTZuMw?oc=5",
+    "date": "2026-12-14",
+    "source": "Retail Technology Innovation Hub",
+    "first_seen": "2026-12-15"
    },
    {
     "type": "news",
@@ -1606,19 +1718,19 @@
     "first_seen": "2026-12-10"
    },
    {
-    "type": "launch",
-    "title": "Ocado Group and Marks & Spencer reset grocery delivery partnership and prep new CFC - Retail Technology Innovation Hub",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZG84RE5hdU9FTl8xS1dRU0tkcHJFYTN5LWtmM21ycUo4R0o3ZC1JUWhtR1VOYXVMb2VsU0V6cDQtTWFfYU8xWXc0LXZPQTdqR2xMLUVpV0JoOE1FLUZhQXNjSWMybmJNSzNaTkI4c3BUTlBBUmFnekRjdGpCaFIyVS1UWHpUWndRMW9UaTY2Tkg3cFhWWnBWUkhMRFQtNERwUWMwQkxKRzBOVC1lSTBnRFUtMVZNUmhER1l1cENVX20zZmtfQS1icTdxRGFPOVg4TVVR?oc=5",
+    "type": "funding",
+    "title": "Ocado & M&S reset partnership as they resolve £190m dispute - businesscloud.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbl9nUlhHSUhmUjJkTl9kLXJHdy1fVG5fTjVSejZrRFF4SUZtMDNtTnFKbjUyWEpDejJmZWo2UHRTcVU2OTZlcGhOWVFOUTBEb2NkV2xsdFFjTGY0c29sd3Y3ZzFnWjZ0cGxDWi14R3VYMW9sX1huQl9aZnFYMEU2ZEFKbHozRkJaemF4VkppTG1ma00?oc=5",
     "date": "2026-12-10",
-    "source": "Retail Technology Innovation Hub",
+    "source": "businesscloud.co.uk",
     "first_seen": "2026-12-10"
    },
    {
     "type": "funding",
-    "title": "Ocado & M&S reset partnership as they resolve £190m dispute - BusinessCloud",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbl9nUlhHSUhmUjJkTl9kLXJHdy1fVG5fTjVSejZrRFF4SUZtMDNtTnFKbjUyWEpDejJmZWo2UHRTcVU2OTZlcGhOWVFOUTBEb2NkV2xsdFFjTGY0c29sd3Y3ZzFnWjZ0cGxDWi14R3VYMW9sX1huQl9aZnFYMEU2ZEFKbHozRkJaemF4VkppTG1ma00?oc=5",
+    "title": "M&S and Ocado reset partnership after ending £190m payment dispute - Retail Bulletin",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNUdTMWhMTVpoU0ZjT012VnRHN2ljM0J6cTAwUDI5cGV5VXlsVkItcWJmY2hSYmxtVHNLbEhPN280V1dVc2dZNk1meGptV1h3cFI5bzdCMTY1ZW9IT3djNW43Zk82T1Rnay1qTW1hU3dzbHo3b3VvUEFiS1JFU3FaNFhkc2huLWN3LWVDdWJKTDdxd0tYNDNzbXpfb3lZSHM4ZzhYenJvYWNJX3BPUDduM0dqX0tjbkx6?oc=5",
     "date": "2026-12-10",
-    "source": "BusinessCloud",
+    "source": "Retail Bulletin",
     "first_seen": "2026-12-10"
    },
    {
@@ -1628,6 +1740,14 @@
     "date": "2026-12-10",
     "source": "Beinsure",
     "first_seen": "2026-12-10"
+   },
+   {
+    "type": "news",
+    "title": "M&S and Ocado revise retail joint venture terms - Retail Insight Network",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR3A5VTVIRmNNTzV3TW1qUEthMVZQcU0zS3BrS01pVXNDM3o2ejduUUNyNmZfYjhhZ2FSczVMVzN0VzJEY2JrNDFKM2ZYQ1pUeVFYUVZValRGNW1ncHNZbkFsekVnR2V3UTQxRVFJQXlVOWhyLTREcm93QU5lVU50azR3eUFvOHVlWTNmYUZGNGw?oc=5",
+    "date": "2026-12-11",
+    "source": "Retail Insight Network",
+    "first_seen": "2026-12-15"
    },
    {
     "type": "launch",
@@ -1646,19 +1766,19 @@
     "first_seen": "2026-12-10"
    },
    {
-    "type": "funding",
-    "title": "M&S and Ocado reset partnership after ending £190m payment dispute - Retail Bulletin",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNUdTMWhMTVpoU0ZjT012VnRHN2ljM0J6cTAwUDI5cGV5VXlsVkItcWJmY2hSYmxtVHNLbEhPN280V1dVc2dZNk1meGptV1h3cFI5bzdCMTY1ZW9IT3djNW43Zk82T1Rnay1qTW1hU3dzbHo3b3VvUEFiS1JFU3FaNFhkc2huLWN3LWVDdWJKTDdxd0tYNDNzbXpfb3lZSHM4ZzhYenJvYWNJX3BPUDduM0dqX0tjbkx6?oc=5",
-    "date": "2026-12-10",
-    "source": "Retail Bulletin",
-    "first_seen": "2026-12-10"
+    "type": "news",
+    "title": "Ocado renews agreement with Marks & Spencer following dropped legal battle - Insider Media Ltd",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaDhiT3JyUldxb0FMUjRGa2RmUXhHUFAxUjJpV0Noa1NZZWh0VGJMem95UEFCWmI2dE54eWZlSFQ4VTZUdUV3eXU3NFdnTElPazFCSXExTFBadXVfamdQRk1MY3QzVmk5ZXpWUTJ6MVVubUZnS0ZDSFZyalFMQThXemItSGJHQ2wzRFZIZVRycnE5WTF4ejdYMDdrZmVfdVNSYmNQN2FHWlpTUU1rOWRrNzBLbURVZw?oc=5",
+    "date": "2026-12-11",
+    "source": "Insider Media Ltd",
+    "first_seen": "2026-12-12"
    },
    {
-    "type": "news",
-    "title": "M&S Food lays groundwork to roll out rapid delivery from stores with Ocado - The Grocer",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd2ZQakh0VHo3cHN4dWtNcWdKdVpQbm9YS1pHNTFDNVhlR0xOMkR1aG5jNzFEX3dQRDNJZ1JRTkNrOGxUVnMwRjgzWHF0NDd3SkdwU19LMXpsTUlycHdCTkJYQVJEQ1hhUU8wa1h1VWlWM0pzUDJ3SGFqZ3JMaVh0NmM0VklQSTVkYWwzX05TVnpubXppOUlDZmNFYzlEdkUwWmxEX0lvRzQzR0FtckxqWnROajZ4V0dLdUdpOXUzdFZDUQ?oc=5",
+    "type": "funding",
+    "title": "M&S and Ocado strike new partnership after ending £190m payment dispute - London Evening Standard",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa3RrRXY5LXVzaW1qVlpJYTNjcmlVZzVVV00tYTFET2ZyWV9DVUVval9fV2VIVXhfVlVpcmQ0c2p3Z1czcGJSLTNfVmllVEpLSmJUS1RtUFhMbDkwbkhsY0w2WXBqaDJmbThjeEJIX05NcGFDRVU2bVZrWDM4NFBwY3o0ZXdGSTgzREhJY0hkelVFdW8xV3pkQW5HU3gyMjRsRVMwaGVlOXZFcnFsTVFrRzFSNFU?oc=5",
     "date": "2026-12-10",
-    "source": "The Grocer",
+    "source": "London Evening Standard",
     "first_seen": "2026-12-10"
    },
    {
@@ -1671,10 +1791,10 @@
    },
    {
     "type": "launch",
-    "title": "Ocado Waives Disputed M&S Payment in Grocery Partnership Reset - Bloomberg.com",
+    "title": "Ocado Waives Disputed M&S Payment in Grocery Partnership Reset - Bloomberg",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnU2aTlrQl9oaWRtd0lDLUxfTzZHMEdVVW5ndzlpN2t2d2NUb25GRHZpQ0NRaXVWMGZTbTgwODdkeEh6MUpJd0JWOVRER3NUaUpIWS1wUlo0VG8tdTVFaGhzdVJoa1hJcmZIbmVOMFZwU0FscHF6SUNMQVBmOGZBRWdkWUcxemxjeTAwT0k4TFBRVnFIVUY1b3RXUUpLSjY4bFo4c1VXSkVtQ0RVUUgyZmxiUQ?oc=5",
     "date": "2026-12-10",
-    "source": "Bloomberg.com",
+    "source": "Bloomberg",
     "first_seen": "2026-12-10"
    },
    {
@@ -1686,6 +1806,22 @@
     "first_seen": "2026-12-10"
    },
    {
+    "type": "funding",
+    "title": "Marks & Spencer and Ocado end dispute over £190m payment with new ‘reset’ deal - Newswav",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdzRpZnliRWpRZjBLRW5Vd2tzWWFwbHMyRXBlZjZuaUVQbUI5YmQ1UDNQMGp6OFAwZEV3Y0wyOU96bFJVNjdDcm50SEFNT3EzblZoQXRsQUlFbGYxa2R0NVNjMDgtcmlZVlBhUUgyb21pS2dVOXpXTVViY3BrQ1FZamFmM3ZXUkp1RnVLbVJVR3FNTVBLQTNUWUNFOVR0c0hqU0Y0MXdqcl9KU3Y0WXhuYmkxUFk?oc=5",
+    "date": "2026-12-10",
+    "source": "Newswav",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "launch",
+    "title": "Ocado Group and Marks & Spencer reset grocery delivery partnership and prep new CFC - Retail Technology Innovation Hub",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZG84RE5hdU9FTl8xS1dRU0tkcHJFYTN5LWtmM21ycUo4R0o3ZC1JUWhtR1VOYXVMb2VsU0V6cDQtTWFfYU8xWXc0LXZPQTdqR2xMLUVpV0JoOE1FLUZhQXNjSWMybmJNSzNaTkI4c3BUTlBBUmFnekRjdGpCaFIyVS1UWHpUWndRMW9UaTY2Tkg3cFhWWnBWUkhMRFQtNERwUWMwQkxKRzBOVC1lSTBnRFUtMVZNUmhER1l1cENVX20zZmtfQS1icTdxRGFPOVg4TVVR?oc=5",
+    "date": "2026-12-10",
+    "source": "Retail Technology Innovation Hub",
+    "first_seen": "2026-12-10"
+   },
+   {
     "type": "launch",
     "title": "Ocado And M&S Reset Partnership With New Growth Plan And Fulfilment Centre - KamCity",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSVFTTGlVTFkyMHpDeGQxOGtvSjZJa3BiUVFHZkpJR2NjVElYb1NQM0JlUXRkWjNBQ3J3LUF6UGRmdm10dGZpUEIzOVpaTmtTMDgtU1V4a3ltbUlOeEk0R0ROMGhMVndXczhsQUZnVEhwaGhVdlYtSjFJcWVqRHg4THZHS3FaMXh1azdaRzJob1FCXzhwZ0RpNnk2V0RwX3hURzVpX2d1TE1EUTVvZF9tYUlQY3lOTkVSYWpZa3pxZUhUa1QwbE93a01QTQ?oc=5",
@@ -1694,28 +1830,20 @@
     "first_seen": "2026-12-10"
    },
    {
-    "type": "launch",
-    "title": "Ocado And Marks & Spencer Reset Partnership With Growth Plans - Checkout",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRWhNTDhjNW5hQXRWRTF2ZHRLREhIdno4SXJhWTlxRWI5cjhLZlZiMjZhMFM2ak14MkRINTB1YlpFWjYyU3hCSTB3Q1AydEtmbFBfc0Q2cEFvY1hoXzRQODMtNDk0SFlvYVVUZFIyZHg4bFBkOXpEaXk3S1M1MGxIcHYyc3ZJdWh4dmd5YTlNYVNHRVFyaDlTczZ4VFNRUQ?oc=5",
-    "date": "2026-12-10",
-    "source": "Checkout",
-    "first_seen": "2026-12-10"
-   },
-   {
-    "type": "funding",
-    "title": "M&S and Ocado end dispute over £190m payment with new ‘reset’ deal - The Independent",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbWM4cllNNUtBYUpNcUR5QW9rd0NTYlc5QU5nZ0Nyc0l2Wk12RloxWmxHSUF6Nmw0M3RIbXNPSGU4aElTZ3FWSUszQ05hWWxlTVhEOGF3RnlGUDJEWFUxZERVOEVFYkZxM1V0QUxyZEs4SkppSm02VElOcFFSR2NVaTBnVkVCN2MwcjJFN0xpOGR3Q3RlUlpDeDdQdWJNWjg?oc=5",
-    "date": "2026-12-10",
-    "source": "The Independent",
-    "first_seen": "2026-12-12"
-   },
-   {
     "type": "news",
     "title": "Here's why Walmart should pilot Ocado Group's game changing online grocery fulfilment technology - Retail Technology Innovation Hub",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbDZ5VWxyMW9MY2tXdWc2akJpbVBucWd2ZzlXV25OcV9pR24yUGp0bUppOXJKRF9odG82amlVZlotaUZ3RzY4REtSeVRCSWpXeVpoMW5xRGtOTnh4aFpzclpWdE5HQW9VTjh1amlxeU0xNWVBVHI2cmhOZnhGMnFWVDZYRk1rSGNfU0xSS1FfUVJjcHl4STBzU0FWSUVqRUJwMm9GZU9OVm41WWdweVdNMFF5WHRQbVFxemZfY2dCb3FZMzRrLVhiX3lmY1M2NFQxeUduMWV2TFRSZFl0NWdn?oc=5",
     "date": "2026-11-23",
     "source": "Retail Technology Innovation Hub",
     "first_seen": "2026-12-04"
+   },
+   {
+    "type": "launch",
+    "title": "Ocado And Marks & Spencer Reset Partnership With Growth Plans - Checkout",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRWhNTDhjNW5hQXRWRTF2ZHRLREhIdno4SXJhWTlxRWI5cjhLZlZiMjZhMFM2ak14MkRINTB1YlpFWjYyU3hCSTB3Q1AydEtmbFBfc0Q2cEFvY1hoXzRQODMtNDk0SFlvYVVUZFIyZHg4bFBkOXpEaXk3S1M1MGxIcHYyc3ZJdWh4dmd5YTlNYVNHRVFyaDlTczZ4VFNRUQ?oc=5",
+    "date": "2026-12-10",
+    "source": "Checkout",
+    "first_seen": "2026-12-10"
    },
    {
     "type": "news",
@@ -1727,19 +1855,11 @@
    },
    {
     "type": "news",
-    "title": "Ocado Group plc Execution Comes Into Focus After the Latest Move as Investors Assess the Next Move (LSE:OCDO) - kalkine.co.uk",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeGlLbllVWTJOQ0NMUnU0U09YVkFOU2VxRW5SWDVGZXV2WlhRNS1ETUkxWVhpS2R6b3NYNjl6ZmhZUjBRbzRIcldRMW1DN0VaVTE4SUJlTUFZd3pQQmdMRk9XdXNxbHBCa2I3c1NTemRaRlEySEhqTGhaMUJpVnlOZFhSZjhRdUlGM2RQN0ZlSU9zTlI0Qko4UTJiV1owWUJHLTctMnY2WXgzMmJXbXlHNVpPaXU5T3JITXBqS0p2VXNuSzVLTUxXVlByc0NJejE1X0tCbGh0emx6UWRa?oc=5",
-    "date": "2026-12-10",
-    "source": "kalkine.co.uk",
-    "first_seen": "2026-12-10"
-   },
-   {
-    "type": "news",
-    "title": "Gap Inc. has itself a very AI Christmas: check out this week's biggest retail technology stories - Retail Technology Innovation Hub",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQb2hJSEE2NTN0YkM4cTJZbW5ZbURMMG1mOENRem5rRUs4dGlhWFFaV2tNNkZJcC1fQU5KVWxndEQybFR3WkYwZkoyZDhVTkN4ZFRpUm9JUEg0dkFBdjdkZ3h6bEkwbjl4eGJKUS1nbFJEb3hFSkVqQmRpVmpLcnNGQUNLa3FjZDhaNXd1U0dOU1p5eUp6RW1FZ0xyX3VXbVpJUkNLR3AyOFVFQXBWZkdndkUxTW1RQnZWdUxRMU1vd01qTmJURVNNbWdicDJVVGJqdUlHcnJBT0ZHZkxoSHc?oc=5",
-    "date": "2026-11-27",
-    "source": "Retail Technology Innovation Hub",
-    "first_seen": "2026-12-09"
+    "title": "Ocado bounces back from boardroom drama as short sellers suffer - The Times",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWmJlemhvelNzcVZjNVQtVjMtTVlESnRVZzNZMWk2RU01dEZETDZ2a19KTV9hVzY3MG82YU1iZXJBbGpJQXdKRFhiSlFrVU83RzNNX3JVYlBXZDhqZlpXaklnZVNOVW9JemtZUEJXSUx3cGJOZ2d6XzRjakp4WGx6Z3Jad1BjYVhuT0tmdEpLOUt4NVBDUGNtSGRoaVNOQldXU3pSWnludmU?oc=5",
+    "date": "2026-10-23",
+    "source": "The Times",
+    "first_seen": "2026-12-15"
    },
    {
     "type": "launch",
@@ -1807,22 +1927,22 @@
    },
    {
     "type": "hn",
-    "title": "Jelly No Puzzle clone playable on iPhone and iPad",
-    "url": "https://jelly.ocaho.com/",
-    "date": "2026-06-15",
-    "points": 2,
-    "first_seen": "2026-12-07"
-   },
-   {
-    "type": "hn",
     "title": "Show HN: San Francisco Library Events",
     "url": "https://sfpl-events.ocaho.com/",
     "date": "2026-07-03",
     "points": 1,
     "first_seen": "2026-12-12"
+   },
+   {
+    "type": "hn",
+    "title": "Define less, check more: Pyrefly now supports attrs",
+    "url": "https://pyrefly.org/blog/pyrefly-attrs/",
+    "date": "2026-07-20",
+    "points": 6,
+    "first_seen": "2026-12-15"
    }
   ],
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-15"
  },
  "Panakeia": {
   "name": "Panakeia",
@@ -1866,7 +1986,7 @@
     "first_seen": "2026-12-08"
    }
   ],
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-15"
  },
  "Sees.ai": {
   "name": "Sees.ai",
@@ -1884,65 +2004,8 @@
   "data": "Flight video and obstacle data for BVLOS safety cases",
   "verified": "no",
   "brief": "no",
-  "signals": [
-   {
-    "type": "news",
-    "title": "Russia's Sberbank doubles down on AI after drone attack on data centre - AOL.co.uk",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX1JIYXJkYUFma2wyTUdiMFhZeVI1clkzcXBfbkF4VkU1Z1l4NE5hRndxZG9WYTcwTmIwX3VZOHByWHZPWGFDd05xWWRBUXk3dzQyVDdjY1ZqS2tZTU4yT0g0ZHdOVUFvVmp5RjBRaUl6cWRGbzAxdW9iM01jcGVRY0VHSDl0RHc?oc=5",
-    "date": "2026-11-12",
-    "source": "AOL.co.uk",
-    "first_seen": "2026-12-07"
-   },
-   {
-    "type": "news",
-    "title": "Comment: Robotics are key to Europe’s evolving energy system - The Engineer",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYkhBZUhZcWhtZkgzNU1VWjFaRkNUeDhsWGdldjJDZG1GbmE3dzNtSVhiLWI1b1Q4bS0wNzc3MW9iVHhrb25oSTJRM19QSllTZ0dIbjlGbmZGUnptLTVvY0E4Sldmczk2SUdMOUlFRENkSnB2MzhEX2hwcXdSQ1VGakZ2cFg5aDdxN3ZpZ1lycGMtWDN1dzhfWGZ5dlhhZw?oc=5",
-    "date": "2026-12-02",
-    "source": "The Engineer",
-    "first_seen": "2026-12-07"
-   },
-   {
-    "type": "news",
-    "title": "AI Finds its Way Into Backcountry Search and Rescue - Communications of the ACM",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNVBFVlpheEJMRzdtSXFrZnBFUkJyaENWaFMtc05nZFJlWGRWMVRUYjBpZTRsLTBZb0ZIV2tPWFJiZmN4NGQzZE1nUzk3eFVuTGl1WlgzRWtFZ3hTQXdzSkVJVGN6YS1vY2FXWTViaER5NHV3Zk1uYnhZa21QS2ExZWZjNkI?oc=5",
-    "date": "2026-10-19",
-    "source": "Communications of the ACM",
-    "first_seen": "2026-12-07"
-   },
-   {
-    "type": "news",
-    "title": "Russia's Sberbank doubles down on AI after drone attack on data centre - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS2JQaFY5VDdnOUdYcklBcXZkV3oyZ01qZHBfM0Y2YlNPNmt3dERETjBkSHF6ZzdqeUtvQjZDQUFEUlliazR2ZEdjTUlHdTVkWmlleFBnV0dab2lqMjBoRzVuZWFZaW1jampkUHhTVHVySXd4ZnFmRHNGd3pseXp1cEJZcWRIcEhIT2VTSW9xNS1HVG9VOWdrRkNYSWUyUHNmc3pOQkdGYkVKaHZVVzN1RG54NA?oc=5",
-    "date": "2026-11-12",
-    "source": "Reuters",
-    "first_seen": "2026-12-07"
-   },
-   {
-    "type": "news",
-    "title": "Axon Enterprise Doubles Down on Skydio as AI Growth Helps Offset Delayed Federal Deals - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdGdsZGc5eWp2T0t1ZjJJNGNhZUQ1VUpLMm9uVUxHdjRDNGo0bTZPc0xMZ3dDdE8xSURLWHEyOHNSOWdvT0NqQk9lRGRMY3ZMWjkwM2Z3SDZGejlDbFFlaVFVOFBpazA0MkI0VVNpencxUFZVNGpXQUEtOV9GdklVUWdhZE93ZVRmOUFpSlFCamdQNTgxSkdsSm94ajQ3OWtWVXF6VnVhWkFDaXloTkNWUTRuWmFFcWtyQ2hUbGxPV1dvZzlJeVlHZFNFRkI4dTI3S0IzUjhYSlp4dy1iNUUzbQ?oc=5",
-    "date": "2026-11-19",
-    "source": "TradingView",
-    "first_seen": "2026-12-07"
-   },
-   {
-    "type": "news",
-    "title": "UBS Sees AI Spending Hitting $1.5 Trillion by 2028, Picks Meta and Amazon as Winners - finance.biggo.com",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KN2NkUEZNby1QSHUzUzk4eHRVYmI4NDlSeWVzSW13ODZwenZOVjFmYTVxWi1sUDdnQ2lTdU5tNnhKTjF6cmFPWHZTT1lsY3NFMFRxMXRLb0lORnpYV0hPaGE1dUNaOUtPODdXYUlkbTRwMmwyaVE?oc=5",
-    "date": "2026-11-20",
-    "source": "finance.biggo.com",
-    "first_seen": "2026-12-08"
-   },
-   {
-    "type": "news",
-    "title": "SES AI Q3 Earnings Call Highlights - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFgyNVhuYmp0RFBBUlAzSGtnMVhUUEQ1NTlHYU9NcXZfV2U5Z0RLRTJTQTVodDhSUHlad0VtaGQ1SEF2MzUzZEgwbUhVcGFab0R5X0pXOEhXMVRQLW9nNVpRbFZXeTNucElLVmU1OXVNZEEtZjNjWWFHSlZkeWZlNkJzQkdLOVd0UzQ1eTVnSnRUbm9zVGdxSDlUYw?oc=5",
-    "date": "2026-11-13",
-    "source": "TradingView",
-    "first_seen": "2026-12-12"
-   }
-  ],
-  "fetched": "2026-12-12"
+  "signals": [],
+  "fetched": "2026-12-15"
  },
  "Fieldwork Robotics": {
   "name": "Fieldwork Robotics",
@@ -1961,7 +2024,7 @@
   "verified": "no",
   "brief": "no",
   "signals": [],
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-15"
  },
  "Helsing UK": {
   "name": "Helsing UK",
@@ -1982,19 +2045,19 @@
   "signals": [
    {
     "type": "launch",
+    "title": "Exclusive: Helsing Receives Its First US HX-2 Drone Production Contract - Tectonic Defense",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVFkzX0dyZjlaZlY0QVFrc1lpVlZGbzJqeDVmc1JHLTl6Q254b0hOV05ZRGtlNWhRazhrZWsyRE5Pd0hjNEExcjNxU3pJR0xZb1ZqcGdsYW1Yd2J1MTVkbU5Ncm9FR0NHMlZpb2xNSGhid2lzM2c1NzFmZkRpSTZXSm1NdWdoaHE5Y2d0Z2Y4azlxSnhFeHNvb1Q1LVNaVFJKbWFRSU9n?oc=5",
+    "date": "2026-12-12",
+    "source": "Tectonic Defense",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "launch",
     "title": "Helsing USA wins DoD contract for HX-2 strike drones - Janes Defence Intelligence",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaF9taGFpU1FUWWZGQVM4djJpYi1NTGpjRFVnV01IaTJYU2NzSHdVVTNrOENJa1dLTERoMFdIaktfSS1KcU5QN013ckZfbElGc04tQVA5dGdZWHI3cVNEbFc0LVlhSm9HTmhuOUQxTEo5TFRfS0ZfSVNpdmxvWml3ay1vZEhTQVFvOExWbG5DNVcxcGJMODJwQk1PbTk2TEU4eW1lOGhZS1pQR05ZcTJlVzc0OVdod25rQW9XMm53?oc=5",
     "date": "2026-12-09",
     "source": "Janes Defence Intelligence",
     "first_seen": "2026-12-09"
-   },
-   {
-    "type": "launch",
-    "title": "Helsing scales back Plymouth factory after losing out on British navy contract - Financial Times",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYkNGLTJCak1jQWVMMXZTSTNfS0VjaS1mZkhLbFlJU2RtWkFabGlNQ2thaFZRbFNqb3gwUXplMm85NGotT3d3a0hjTjVjbjI5SXVhSW8xVXc1aFpuVmF0M05jOGhZaTd6YVdBWkc1WnhGRFdyZmtJR0RwXzdranBnbHA0MFI?oc=5",
-    "date": "2026-11-18",
-    "source": "Financial Times",
-    "first_seen": "2026-12-12"
    },
    {
     "type": "news",
@@ -2003,6 +2066,22 @@
     "date": "2026-11-18",
     "source": "Navy Lookout",
     "first_seen": "2026-12-07"
+   },
+   {
+    "type": "news",
+    "title": "Helsing wins first U.S. production deal for HX-2 strike drones - The Defence Blog",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd1RHVFRKUFd1Zjg0NC0xNThmOFlNWlJUdGM1OEVZWnNDUDd3U1RraXhZQjV5VXpkQnN4bnZwZTQ3M0M2YVlWVmx2aEgxM3BBUmlsOEUtWGUxOVhUNTZobnBrNFhIbFR6UHJDLUxidGZ4eW5POXJUYUE5SUlSWElwdmtjajFsNVcxUUtsMFVqR3bSAZYBQVVfeXFMUFROenR2bktpcnRnMTVNXzB6OG1SS1NzV08wLVB1bFlQa2steHQ0T3NEVEx0YkVhdUhrTlBHdks2QVJNa3p2U0pCc2JOSXlmclo1OVk0N2pPZzA1MnlwOGkwWkF5MEduVUdDVFkyV2NsZTdDUnR5eklsVVg4cjc3UkdoVS05cENvalZZaU5ldFBCektVNUtR?oc=5",
+    "date": "2026-12-11",
+    "source": "The Defence Blog",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "news",
+    "title": "US special forces order Helsing’s HX-2 strike drone - Envanter Medya",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObVZOXzg1SjRRQXY4Tkl5RGF6Rlo3QmMycTJOTko0SzlsRTVVeVJ6T2QwMHUtZXhyaVVMdVJMeFp0RkdMRDNXUVNkYUhnSE9QVWpuSHhEQmdrNUxUQ1VQM2k4ZDcxQ0JKU21PR0hhbnJqbzRmckR4TWREbXRkZUpFaw?oc=5",
+    "date": "2026-12-13",
+    "source": "Envanter Medya",
+    "first_seen": "2026-12-15"
    },
    {
     "type": "news",
@@ -2038,11 +2117,19 @@
    },
    {
     "type": "news",
-    "title": "Helsing weighs buying Dutch cruise-missile maker Destinus, valued at $3-6bn, in what would be its biggest deal; Helsing says it is not in a takeover process - Dealroom",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORENfcUJxRElSaUROUlFEUE10LVBFTzVHaWlXMTl3VUhPcmFKSVBSSHpybmp2VmVkOXFNTWxQWGJyU3dsSjUwUVc0cy1UZkxZVV9VSmFoYllwQ3JjZFN5ZTRkYXVNckxselhza1RELTROdFc5R2ltbWROV0lKekdSLUM5ZElHV2FMNjVHQ3NneTZvX3pnZzlfMjBIcmdFaEVaeExZRVpR?oc=5",
-    "date": "2026-11-25",
+    "title": "Citigroup Gathers Europe’s Defense Dealmakers, Startups to Talk Tie-Ups - Bloomberg",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPXzhvTndOWGhfSG1Xb3lJTmRvZ05uMEVpaS00dDRvZVJoN0hoakpRYmNOX3FMdGNHUElLNjg5cms2ZzBITnVyMi0wNkdiZVVyVFlZWXR1NEZPZjNCSGZFX1VIN3gwbFgyZndTMzJyV2x5dTJEaGs3ZGZNUVFLdjY4U0FhR3VQYWdjd0xaeFJRZmpuamkzZnJXMWJDby1xRTRPSFdydm1PaWtITHAtYlZtVzhiUDlCLXF1bk4wMEVGUHZPUQ?oc=5",
+    "date": "2026-11-30",
+    "source": "Bloomberg",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "launch",
+    "title": "Helsing scales back its Plymouth factory after losing the Royal Navy's Atlantic Net contract - Dealroom",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR21LUk0taVEyUlhLemVibzY0NnlMdWoxMzE0WlBUV0pySkd0YUxNWldqSEhmclNqVHVtVGlZdmFVelFpRGV0NjlEYWZNem1IRzFubEgzLU90T24zdVM4UHRQQ1NwZ3Fkb2VFU0NxSFVBejhyUVVQZkNPTGYwemtROUF5NGxJMWFIczNJT1Z0RHhtdWszMXlJb2VpckFiajNmNm1yaWFSMk80eGR3dmhubEdaeUJGTlF6TGJHTzJGaGYyYlNk?oc=5",
+    "date": "2026-11-20",
     "source": "Dealroom",
-    "first_seen": "2026-12-12"
+    "first_seen": "2026-12-15"
    },
    {
     "type": "launch",
@@ -2069,36 +2156,20 @@
     "first_seen": "2026-12-09"
    },
    {
-    "type": "launch",
-    "title": "Helsing unveils Contra and two new interceptors for drone defence - Aerospace Global News",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uZW4xb0NHNk1ERmFveFFFM3Y2WGtJMHM2RW1ZVnUwVjhWbVNMU2REVk5HT3h5UWJ2cFRHMWh3aXQtdGFfcTYwdGNQY1JqY1hROFo1dE1sZWhrQThxOUVpLTlkb0VUcXpfNTBHQnNlV3RLMnhtMFE?oc=5",
-    "date": "2026-10-27",
-    "source": "Aerospace Global News",
-    "first_seen": "2026-12-07"
-   },
-   {
-    "type": "news",
-    "title": "Helsing Clarity vs Palantir Maven: What Is Proven So Far - Startuprad.io",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbVFpSVk3TEQtZGZ4MTFRUTNJYmhaS1NROWZ3c0IyNGZSRDhWNTFMdGg5dmRiQmFMREIyNUhCd1RCU3ZoVUFueHowYXUzX0RnZmF4ckd4OFhEX0RwSWxYdE83Z2IyQ0Q4ZVY5NVFLbDRIZXcwTlNzYTdLdmk2QWVVcg?oc=5",
-    "date": "2026-11-29",
-    "source": "Startuprad.io",
-    "first_seen": "2026-12-12"
-   },
-   {
-    "type": "launch",
-    "title": "Germany’s Helsing Unveils AI Defence Software to Challenge Palantir’s Military Dominance - Modern Diplomacy",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa0NDRF83UHlyelJQWkU0OE9Yekg0Sk5sN2w0V0c2eXJORC1iVDJHNm4xZlBDZUs3ekxhTF93RkQzLXlVSUxhcWpyUXNLczZweHk0U0o1UzJia016azJfd2VaVlVFWnFQdFAtMGpOQmdTMjk4b21aWFh2c0U5bGFZazhnY2ZCUTRvUWtoYjJWbHpwZThPYURac3Z0Z2dPR2tSZnZtMFVzTWNFak85aGN0S0Y0MDFGbzFsZUY1SlU1aEJMMTQ?oc=5",
-    "date": "2026-11-10",
-    "source": "Modern Diplomacy",
-    "first_seen": "2026-12-07"
-   },
-   {
     "type": "news",
     "title": "Germany’s Helsing Challenges Palantir With Defence AI Platform - Silicon UK",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wemdMV1N2UEsxaUw2Q2p1cy1jU2FJcjRkTkhRZWdaZTlWdlBJNklaWF81NjhfTlhlQ25Mc2VCSmdfeVZjNllpbXAwQWZfV2NjcVRWMzNYeUNqQUtwUlRIT0JIc2JSYXM1UE1yaQ?oc=5",
     "date": "2026-11-12",
     "source": "Silicon UK",
     "first_seen": "2026-12-07"
+   },
+   {
+    "type": "launch",
+    "title": "Helsing unveils Clarity, a sovereign software platform for military intelligence - Helsing",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZnh5VWprV1dSU1RZTmpzbENjZGl5c2s1ekgwTzlBMV9pa1c0Z0kxc09BVDNmV1YtbkNpbmh3d3FGOHNIMnJ6eUxxM1duM3g1dTZIN1FUQXJ3d21oZHpPbUdwMEk3a0oySjhCU3BJWE9TcElXTnE2ZUZaZEpCd2k2ZjVSUk0wem40QjNJR3RwSDlITTdCVGZsZVNOZElVd0pvUko2M2ZwcFpReEE?oc=5",
+    "date": "2026-11-11",
+    "source": "Helsing",
+    "first_seen": "2026-11-26"
    },
    {
     "type": "launch",
@@ -2118,18 +2189,42 @@
    },
    {
     "type": "launch",
-    "title": "Helsing unveils Clarity, a sovereign software platform for military intelligence - Helsing",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZnh5VWprV1dSU1RZTmpzbENjZGl5c2s1ekgwTzlBMV9pa1c0Z0kxc09BVDNmV1YtbkNpbmh3d3FGOHNIMnJ6eUxxM1duM3g1dTZIN1FUQXJ3d21oZHpPbUdwMEk3a0oySjhCU3BJWE9TcElXTnE2ZUZaZEpCd2k2ZjVSUk0wem40QjNJR3RwSDlITTdCVGZsZVNOZElVd0pvUko2M2ZwcFpReEE?oc=5",
-    "date": "2026-11-11",
-    "source": "Helsing",
-    "first_seen": "2026-11-26"
+    "title": "Helsing unveils Contra and two new interceptors for drone defence - Aerospace Global News",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uZW4xb0NHNk1ERmFveFFFM3Y2WGtJMHM2RW1ZVnUwVjhWbVNMU2REVk5HT3h5UWJ2cFRHMWh3aXQtdGFfcTYwdGNQY1JqY1hROFo1dE1sZWhrQThxOUVpLTlkb0VUcXpfNTBHQnNlV3RLMnhtMFE?oc=5",
+    "date": "2026-10-27",
+    "source": "Aerospace Global News",
+    "first_seen": "2026-12-07"
    },
    {
     "type": "news",
-    "title": "Helsing buys into drone maker Destinus as Europe's defence startups start to consolidate - Dealroom",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVzFwMGt0c2VUdmZxVWpEZkdETWZOdVo2eGxwTTV4M1F0ZVI2d01LQjZHNUpULUVPbzRwTEp3ZTYwaHV6d3d5UUdXLUdiTkhVUk44MndjRU9idXBZVHlndEJxaVNicHZ2QkZXOU9NU1pWVTJEXzRBcXlIVXVGX0NJV2JaeUNIVHNlbGxZeEFNb3lLTDlKSm9yVFZ4c1hoUTM1dHdxd3FwX0F2aFpBOWhYRThIOXoyaXUwUUE?oc=5",
-    "date": "2026-10-20",
+    "title": "Helsing weighs buying Dutch cruise-missile maker Destinus, valued at $3-6bn, in what would be its biggest deal; Helsing says it is not in a takeover process - Dealroom",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORENfcUJxRElSaUROUlFEUE10LVBFTzVHaWlXMTl3VUhPcmFKSVBSSHpybmp2VmVkOXFNTWxQWGJyU3dsSjUwUVc0cy1UZkxZVV9VSmFoYllwQ3JjZFN5ZTRkYXVNckxselhza1RELTROdFc5R2ltbWROV0lKekdSLUM5ZElHV2FMNjVHQ3NneTZvX3pnZzlfMjBIcmdFaEVaeExZRVpR?oc=5",
+    "date": "2026-11-25",
     "source": "Dealroom",
+    "first_seen": "2026-12-12"
+   },
+   {
+    "type": "launch",
+    "title": "Germany’s Helsing Unveils AI Defence Software to Challenge Palantir’s Military Dominance - Modern Diplomacy",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa0NDRF83UHlyelJQWkU0OE9Yekg0Sk5sN2w0V0c2eXJORC1iVDJHNm4xZlBDZUs3ekxhTF93RkQzLXlVSUxhcWpyUXNLczZweHk0U0o1UzJia016azJfd2VaVlVFWnFQdFAtMGpOQmdTMjk4b21aWFh2c0U5bGFZazhnY2ZCUTRvUWtoYjJWbHpwZThPYURac3Z0Z2dPR2tSZnZtMFVzTWNFak85aGN0S0Y0MDFGbzFsZUY1SlU1aEJMMTQ?oc=5",
+    "date": "2026-11-10",
+    "source": "Modern Diplomacy",
+    "first_seen": "2026-12-07"
+   },
+   {
+    "type": "news",
+    "title": "Helsing Clarity vs Palantir Maven: What Is Proven So Far - Startuprad.io",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbVFpSVk3TEQtZGZ4MTFRUTNJYmhaS1NROWZ3c0IyNGZSRDhWNTFMdGg5dmRiQmFMREIyNUhCd1RCU3ZoVUFueHowYXUzX0RnZmF4ckd4OFhEX0RwSWxYdE83Z2IyQ0Q4ZVY5NVFLbDRIZXcwTlNzYTdLdmk2QWVVcg?oc=5",
+    "date": "2026-11-29",
+    "source": "Startuprad.io",
+    "first_seen": "2026-12-12"
+   },
+   {
+    "type": "launch",
+    "title": "Helsing Unveils Contra Air Defence System - Overt Defense -",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcEk0N1RaV182M0VSUFRaVERoZm9BY3E1ZU1Ra19TSEpVbDMweFpyXzVDeUVCdTZ1OGR2b3hYTFFNemZjT2hHaFAweDBnR1Q5ZXJpV2dCdzFwVjlXQmV6RnFvRGNPRk0zeG5qQ2RCQ19VN2FmUXJPMWVJa21oZFdDa01LN0hFa0Y0NVE?oc=5",
+    "date": "2026-11-05",
+    "source": "Overt Defense -",
     "first_seen": "2026-12-07"
    },
    {
@@ -2142,10 +2237,10 @@
    },
    {
     "type": "launch",
-    "title": "Helsing Unveils Contra Air Defence System - Overt Defense -",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcEk0N1RaV182M0VSUFRaVERoZm9BY3E1ZU1Ra19TSEpVbDMweFpyXzVDeUVCdTZ1OGR2b3hYTFFNemZjT2hHaFAweDBnR1Q5ZXJpV2dCdzFwVjlXQmV6RnFvRGNPRk0zeG5qQ2RCQ19VN2FmUXJPMWVJa21oZFdDa01LN0hFa0Y0NVE?oc=5",
-    "date": "2026-11-05",
-    "source": "Overt Defense -",
+    "title": "Helsing launches autonomous Contra air defence/C-UAS system to mitigate high speed drone swarms - Unmanned airspace",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdHl0WmVFVHZXLWxvYUNfTGdOWFZUUk83UnBZSldRNEYxWmdqZFU0ZU5rMkFkdHdSMTdyWklaQm55a3FNbU9kSFhlVXNLTnFzZVRuS0ZQVWFiaEZyZHRxai1ick9ZTWRrYzVLbDRuakMybExGalJuVnMtcVJIZnFUWXpXeUpiUTc0TmJnR292enE4M1FOakxvb1Z1ODZkWGZVVGxIbTNvZGtXUWhyaU9GaTRZR2FMUlZIS3Z1d3d2blZfa2tXQjVhazB3WDNOZlNnYkRad0tkUXpfbTYtZGFOeUxaR0tvbFR6SDZUSDczU0s2NEFXakE?oc=5",
+    "date": "2026-10-27",
+    "source": "Unmanned airspace",
     "first_seen": "2026-12-07"
    },
    {
@@ -2157,11 +2252,19 @@
     "first_seen": "2026-12-07"
    },
    {
+    "type": "news",
+    "title": "Helsing buys into drone maker Destinus as Europe's defence startups start to consolidate - Dealroom",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVzFwMGt0c2VUdmZxVWpEZkdETWZOdVo2eGxwTTV4M1F0ZVI2d01LQjZHNUpULUVPbzRwTEp3ZTYwaHV6d3d5UUdXLUdiTkhVUk44MndjRU9idXBZVHlndEJxaVNicHZ2QkZXOU9NU1pWVTJEXzRBcXlIVXVGX0NJV2JaeUNIVHNlbGxZeEFNb3lLTDlKSm9yVFZ4c1hoUTM1dHdxd3FwX0F2aFpBOWhYRThIOXoyaXUwUUE?oc=5",
+    "date": "2026-10-20",
+    "source": "Dealroom",
+    "first_seen": "2026-12-07"
+   },
+   {
     "type": "launch",
-    "title": "Helsing launches autonomous Contra air defence/C-UAS system to mitigate high speed drone swarms - Unmanned airspace",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdHl0WmVFVHZXLWxvYUNfTGdOWFZUUk83UnBZSldRNEYxWmdqZFU0ZU5rMkFkdHdSMTdyWklaQm55a3FNbU9kSFhlVXNLTnFzZVRuS0ZQVWFiaEZyZHRxai1ick9ZTWRrYzVLbDRuakMybExGalJuVnMtcVJIZnFUWXpXeUpiUTc0TmJnR292enE4M1FOakxvb1Z1ODZkWGZVVGxIbTNvZGtXUWhyaU9GaTRZR2FMUlZIS3Z1d3d2blZfa2tXQjVhazB3WDNOZlNnYkRad0tkUXpfbTYtZGFOeUxaR0tvbFR6SDZUSDczU0s2NEFXakE?oc=5",
-    "date": "2026-10-27",
-    "source": "Unmanned airspace",
+    "title": "Helsing Unveils Contra for Air Defense - Tectonic Defense",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42aFN1emtrY2lhNUJ2VEhJc3VBN3pFajhSMGcxdTNOTXpjUnBkaEdYNXl3aFAzOExvV0tEbGdpNGhZeHZnVy0tdHRrMFItZDhWODh0cV9rSnI1S1ZnZWRZR3NNLTVBZ3UtemJzcFVvNmZIOVlqbEZUV0ZTTQ?oc=5",
+    "date": "2026-10-26",
+    "source": "Tectonic Defense",
     "first_seen": "2026-12-07"
    },
    {
@@ -2174,27 +2277,27 @@
    },
    {
     "type": "launch",
-    "title": "Helsing unveils Contra AI air defence with AD-1 Inferno and AD-2 Ambush interceptors - Dealroom",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVNZR1ZVanVwSFF6U1JSWnZYckkxZDJIZE1lWkY3dnpUcWdiQ0ZaNHRPbDkwUElYNS1SOHFHN3NtaUdHUi1BcXA1MnhiSDB2ZEdlVEJqbEhraXcxbl9jaG1Pc1JUOVBOSVc3TE1nSUJqTXFadFBKX0lPYW5GcUt3b2VvYzRidzFDZ3JQR0VlbFh0UHJOYjdIcFRHUjNzYVlmTlZiTTNqUFg1ZVphQ2hFdFdPRFVpdjE2cVE?oc=5",
-    "date": "2026-10-26",
-    "source": "Dealroom",
-    "first_seen": "2026-12-09"
-   },
-   {
-    "type": "launch",
-    "title": "Helsing Unveils Contra for Air Defense - Tectonic Defense",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42aFN1emtrY2lhNUJ2VEhJc3VBN3pFajhSMGcxdTNOTXpjUnBkaEdYNXl3aFAzOExvV0tEbGdpNGhZeHZnVy0tdHRrMFItZDhWODh0cV9rSnI1S1ZnZWRZR3NNLTVBZ3UtemJzcFVvNmZIOVlqbEZUV0ZTTQ?oc=5",
-    "date": "2026-10-26",
-    "source": "Tectonic Defense",
-    "first_seen": "2026-12-07"
-   },
-   {
-    "type": "launch",
     "title": "Helsing unveils Contra air defence system and two interceptors to counter mass attacks - Defence Industry Europe",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUm1CU1FEZTBwOTd1WVlMRnp2VUt3T3lNX1NrYWM5TlFHSzc0dzUyU2E0ck5UR0hIaEZjNDRpdEdQMGlZWG5ZVFVma3RCRkRLY0JIdU44SjAzRC04QTg0TS1hbmVKb2RiNENmX1UxbXgxaFozaDdNcVN2NEw0SkpCbzFPSTJlb1lXLTc0N0h2WUpJb3dKcHh2Qmh5ckJ0NHFpUFUxQmhvb3VrakUzZTc1YUZHRHJTdw?oc=5",
     "date": "2026-10-26",
     "source": "Defence Industry Europe",
     "first_seen": "2026-12-09"
+   },
+   {
+    "type": "launch",
+    "title": "Anduril and Helsing Unveil Air Defence Interceptor Families in the Same Week - The Aviation Hub",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96dWRISmpNUzFTSXYwODVPX2l4aVhtYWVFVzczX2l2RkE2aGgwV3Nkb2VoR3RiLXBHV3JueDd0eEwwR0FKeUh4UlZaeXIyNFJqajI2bkNJNFJnR3pkVVNhVk56MUdkcjRwVFF6ZVlxdWZUNFZXb3JRVkVn?oc=5",
+    "date": "2026-10-27",
+    "source": "The Aviation Hub",
+    "first_seen": "2026-12-15"
+   },
+   {
+    "type": "news",
+    "title": "Russia building four thousand jet strike munitions a month - UK Defence Journal",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObUc1SVY4YzRJRmd2VnhaaHRuc09yTkVORmwxQWVwZHJoQUozdTl6VWpvdkVzWkF5aDlmNzliZnI2UGs5MHItMGtTUlRvVWJ3WmpyU2s1cEh5eV9wRWpwVElVVFBvS1BtY0hUbEwyaXZIQWZEaXc1c3N0c25xbjlUUm0ySG5qYVRHbk92S0Y0NnYtT0xRZ0E?oc=5",
+    "date": "2026-11-16",
+    "source": "UK Defence Journal",
+    "first_seen": "2026-12-15"
    },
    {
     "type": "news",
@@ -2203,38 +2306,6 @@
     "date": "2026-10-28",
     "source": "MiGFlug",
     "first_seen": "2026-12-09"
-   },
-   {
-    "type": "news",
-    "title": "Helsing rolls out Contra air defense design, plus two new inteceptors - Breaking Defense",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ180eW9pQWhmakRHZmVpNG1rd1owYnJYdFRqX25DX1ZVYWV6bUpFSDNhekg0TlkyN0Y0eEFXU1RMOVo0MVVIVmZrYl8ybWx2ckFXckpIY1pvZVI0SldCdUpPRFZlRDBoUHJkZ2Rucm5rYmFzYkdDcVhYeTZxbWdFZEtFY0tZaC05WkxJTWtWenVyZ3VBTnQ3VTFHdVpVUmVDNHJkZElUYnM?oc=5",
-    "date": "2026-10-26",
-    "source": "Breaking Defense",
-    "first_seen": "2026-12-12"
-   },
-   {
-    "type": "news",
-    "title": "German defence startups expand ties with Ukraine’s neo-Nazi Azov network - Harici",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMGVudk8ycVV6eFVmT1pCaW9wXzRTUkdEbmJkQU9RZzZIUUt2T3AyVlhnNlJUNjRIb3M1UlBqa0M3WUJvTXg2c0hRNzJxbWo3djlIZXkyT3JVeHN4QXRYLWMzaV8ySWRZTjloZHRTclVJUjNWaFg3eXZJdmRKc3lkM0FyMTYtRHVacTBqUjloYVhvdDZEdXJXSEFBb0owVF90MUJ1Q2JR?oc=5",
-    "date": "2026-12-02",
-    "source": "Harici",
-    "first_seen": "2026-12-12"
-   },
-   {
-    "type": "news",
-    "title": "Helsing enters market for battlefield software built on combat data - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcUgzMUpSSXdKMXRNZE83Z0hqMjk0eW1vTXRkZlFvd3cxbTlTQVVZS28zMkFGcGxpMWdQc1A2MDJjTDU3VXdMdHJFWEZjeXE2eXpYU0c5LXhuaWF0b2JDRHY5RXJldm55VnZYQWk2MnU1T1NSWHZtMGZYTzcyZGpWeEZ3d1VpUjNNOHlDQnc3M201Q1JiSUZYY2dvYjNmdExPZ2QzMnYxZy1rNjA?oc=5",
-    "date": "2026-11-11",
-    "source": "Reuters",
-    "first_seen": "2026-12-12"
-   },
-   {
-    "type": "launch",
-    "title": "Germany's Helsing, Which Supplies Drones to Ukraine, Unveils Air Defense System With Two Interceptors - Оборонка",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN184S0tSRmhJN1hlNS1MVTdBaDdFTFYzUWVnb0dWWWJkQlBsV1NQZTRkNnh4VTRacUlYdUxaV25OVXJmdzhzUEhDQzZFekY3dlBFZEU5dldGYkJqMFhCLVQ5Yk9BYnFicXhySi15SWtHX0U2ZXN6c3lpMWlZX0FQT9IBhgFBVV95cUxQNUZiZk42NDFIUV9LdUU0YVZlblpBZzhEZUF0N2diWDlqZGJMM0ZZOEI3dWVXLTlIMTRJam5XeXQ5ZGsxOHdpajFkTzVHVjExUXJLN1lTQ19SNXFoV1Nhb2pXX3lQV1ppbzhxUTRrY05oVDV2X01jQjZ0am5ha3dfcklSekV1Zw?oc=5",
-    "date": "2026-10-26",
-    "source": "Оборонка",
-    "first_seen": "2026-12-12"
    },
    {
     "type": "job",
@@ -2371,14 +2442,14 @@
    },
    {
     "type": "hn",
-    "title": "On Comments",
-    "url": "https://blog.helsing.ai/posts/on-comments/?from_theconsensus=1",
-    "date": "2026-08-11",
+    "title": "Roast: Rust code intelligence engine for AI coding agents",
+    "url": "https://github.com/helsingin/roast",
+    "date": "2026-12-12",
     "points": 1,
-    "first_seen": "2026-11-16"
+    "first_seen": "2026-12-15"
    }
   ],
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-15"
  },
  "Wootzano": {
   "name": "Wootzano",
@@ -2397,6 +2468,6 @@
   "verified": "no",
   "brief": "yes",
   "signals": [],
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-15"
  }
 }

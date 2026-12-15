@@ -1,26 +1,28 @@
-# Signal Desk digest, 2026-12-12
+# Signal Desk digest, 2026-12-15
 
 ## Hot accounts
-- **Ocado Technology** (400): M&S and Ocado strike new partnership after ending £190m payment dispute (2026-12-11); hiring 4 ML/CV roles: Data Engineer 
-- **Wayve** (370): Germany targets faster rollout of autonomous vehicles with draft reforms (2026-12-09); hiring 33 ML/CV roles: Staff Machine Learning Engineer, Data Curation & Dataset Strategy
-- **Humanoid** (330): Robotics startup Genesis AI raises $500m backed by Nvidia (2026-11-17); hiring 10 ML/CV roles: Senior Dev/ML Ops Engineer
-- **Helsing UK** (316): Helsing USA wins DoD contract for HX-2 strike drones (2026-12-09); hiring 10 ML/CV roles: AI Research Engineer - ML & Signal Processing
+- **Humanoid** (415): Robotics startup Genesis AI raises $500m backed by Nvidia (2026-11-17); hiring 10 ML/CV roles: Senior Dev/ML Ops Engineer
+- **Ocado Technology** (400): Ocado & M&S reset partnership as they resolve £190m dispute (2026-12-10); hiring 4 ML/CV roles: Data Engineer 
+- **Helsing UK** (328): Exclusive: Helsing Receives Its First US HX-2 Drone Production Contract (2026-12-12); hiring 10 ML/CV roles: AI Research Engineer - ML & Signal Processing
+- **Wayve** (310): Wayve and Uber launch UK’s first autonomous ride-hailing service (2026-11-18); hiring 33 ML/CV roles: Staff Machine Learning Engineer, Data Curation & Dataset Strategy
+- **Oxa** (255): Next stage of DHL autonomous vehicle rollout to take place at Heathrow (2026-12-14)
 
 ## New signals since yesterday
-- **Ocado Technology**: [news] Ocado renews agreement with Marks & Spencer following dropped legal battle - Ins; [funding] M&S and Ocado end dispute over £190m payment with new ‘reset’ deal - The Indepen; [hn] Show HN: San Francisco Library Events
-- **Wayve**: [news] Valeo and Wayve Partner on Mass-Production AI Driver Assistance Combining Drivin; [news] Valeo and Wayve pre-integrate AI Driver with parking stack - AI Weekly
-- **Helsing UK**: [news] German defence startups expand ties with Ukraine’s neo-Nazi Azov network - Haric; [news] Helsing Clarity vs Palantir Maven: What Is Proven So Far - Startuprad.io; [news] Germany's Helsing considering takeover of Destinus, Handelsblatt says - Yahoo Fi
-- **Oxa**: [launch] Oxa, DHL and Applied EV advance Heathrow autonomous airside logistics deployment; [news] DHL advances autonomous baggage handling trials at Heathrow - Zag Daily; [news] DHL, Oxa and Applied EV advance autonomous baggage handling at Heathrow - Roboti
-- **Skyports Drone Services**: [launch] Skyports deploys BVLOS drones to monitor power project - The Engineer; [news] Ørsted's Turbine Drone Looks Like a DJI Heavy Lifter the US Taxes 100% - DroneXL; [news] HumeLink West takes drone monitoring to new heights - Energy Magazine
-- **Kheiron Medical**: [hn] Show HN: KeronisEngine – C++20 trading engine for equities, crypto, Polymarket; [hn] After Parallel Turbo, Keiro launches $0.10/1K web search
-- **Sees.ai**: [news] SES AI Q3 Earnings Call Highlights - TradingView
-- **Tharsus**: [hn] Tesla unveils 'flying' Roadster with SpaceX thrusters [video]; [hn] NASA Fires Up Powerful Lithium-Fed Thruster for Trips to Mars; [hn] AI Can't Recreate the Thrust Game (But It Can Help You Understand It)
-- **Panakeia**: [hn] Ask HN: Do you see a Pancake in the top left menu at Github.com?
+- **Humanoid**: [paper] Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and; [paper] Floating-Base Distillation: Accelerating RL Skill Training over Humanoid Whole-B; [paper] VIREO: Visual-Inertial-based Reconstruction with Euclidean-Distance Optimization
+- **Ocado Technology**: [news] Ocado Group and M&S shake hands on new Merseyside CFC: last week’s biggest retai; [news] M&S and Ocado revise retail joint venture terms - Retail Insight Network; [funding] Marks & Spencer and Ocado end dispute over £190m payment with new ‘reset’ deal -
+- **Helsing UK**: [news] US special forces order Helsing’s HX-2 strike drone - Envanter Medya; [launch] Exclusive: Helsing Receives Its First US HX-2 Drone Production Contract - Tecton; [hn] Roast: Rust code intelligence engine for AI coding agents
+- **Wayve**: [news] Sci-Fi Vertical Series WAYVE 2.0 From Filmmaker Britt Banks Debuts on BLKScript ; [news] Valeo and Wayve collaborate on driver assistance and parking software - Yahoo Au; [news] CoreWeave signs multi-year cloud agreement with Wayve - Data Center Dynamics
+- **Oxa**: [launch] Next stage of DHL autonomous vehicle rollout to take place at Heathrow - Fleet N; [paper] The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Fo; [paper] Yimao: Goal-Centered Agents for Long-Horizon Tasks in Open Environments
+- **CMR Surgical**: [news] A surgical robot maker's U.S. sales would go through Stryker under the new allia; [paper] Surgical Master Console Using General-Purpose Robot Arms and a Separable Articul; [paper] NVIDIA Cosmos-H-Dreams: Real-Time Generative Physics Simulation for Surgical Rob
+- **Automata**: [funding] Laboratory Robotics Market to Reach US$5.07 Billion by 2035 as - openPR.com
+- **Skyports Drone Services**: [news] Michigan's $512,168 Drone Grant Flew Mail to Great Lakes Freighters - DroneXL; [paper] Photometric classification and out-of-taxonomy detection of ZTF transients with ; [paper] A data processing pipeline for the WINTER near-infrared surveyor using the $\tex
+- **Proximie**: [news] Nadine Hachach-Haram - yespress.io; [news] Proximie - Connected operating room software - yespress.io; [news] Proximie Expands US Transformation Team With New Leadership as Demand for Surgic
+- **Kheiron Medical**: [hn] From Portability to Conformance: A New Chapter for Layered Vulkan on Apple; [hn] MoltenVK (Vulkan on Metal) was deprecated in favor of KosmicKrisp
 
 ## Briefs ready
 - Oxa (medium confidence, 2026-10-06)
-- Dexory (medium confidence, 2026-10-05)
 - Proximie (medium confidence, 2026-10-06)
+- Dexory (medium confidence, 2026-10-05)
 - Wootzano (low confidence, 2026-10-05)
 
 Open the desk: https://qaisak.github.io/signal-desk/
