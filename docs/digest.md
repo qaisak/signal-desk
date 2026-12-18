@@ -1,23 +1,24 @@
-# Signal Desk digest, 2026-12-17
+# Signal Desk digest, 2026-12-18
 
 ## Hot accounts
 - **Humanoid** (415): Robotics startup Genesis AI raises $500m backed by Nvidia (2026-11-17); hiring 10 ML/CV roles: Senior Dev/ML Ops Engineer
-- **Ocado Technology** (400): M&S and Ocado end £190m dispute as partners reset relationship for growth (2026-12-10); hiring 3 ML/CV roles: Data Engineer 
-- **Helsing UK** (328): Exclusive: Helsing Receives Its First US HX-2 Drone Production Contract (2026-12-09); hiring 10 ML/CV roles: AI Research Engineer - ML & Signal Processing
-- **Wayve** (310): Wayve and Uber launch UK’s first autonomous ride-hailing service (2026-11-18); hiring 31 ML/CV roles: Staff Machine Learning Engineer, Data Curation & Dataset Strategy
-- **Oxa** (290): Oxford autonomous car firm narrows annual losses to £52.5m (2026-10-20)
+- **Oxa** (405): Oxa Receives Investment From Verdane (2026-12-18)
+- **Ocado Technology** (400): M&S and Ocado strike new partnership after ending £190m payment dispute (2026-12-11); hiring 3 ML/CV roles: Data Engineer 
+- **Helsing UK** (328): Helsing USA wins DoD contract for HX-2 strike drones (2026-12-09); hiring 10 ML/CV roles: AI Research Engineer - ML & Signal Processing
+- **Wayve** (295): Wayve, Stellantis, and NVIDIA Collaborate to Advance Safe and Responsible Autonomous Vehicle Deployment across France (2026-11-02); hiring 30 ML/CV roles: Staff Machine Learning Engineer, Data Curation & Dataset Strategy
+- **Dexory** (285): Dexory (2026-12-08)
 
 ## New signals since yesterday
-- **Humanoid**: [paper] Vibe-Anime: Making 2D Performances Programmable through a Unified Object Model a; [paper] FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives; [paper] MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids
-- **Ocado Technology**: [news] Why Did Ocado Group plc LSE:OCDO Drop 2.13% Amid Cautious Trading in London? - k; [launch] Ocado calls off M&S legal threat in reset of troubled partnership - Financial Ti
-- **Helsing UK**: [news] Germany's Helsing to supply Ukraine with 6,000 drones, Sueddeutsche reports - Re; [launch] Helsing unveils Contra AI air defence with AD-1 Inferno and AD-2 Ambush intercep
-- **Wayve**: [news] CoreWeave and Wayve Sign Multi-Year Deal to Train Wayve's AI Driver on Nvidia Bl
-- **Oxa**: [paper] Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems; [paper] ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic C; [paper] Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops
-- **CMR Surgical**: [news] Sidley Represents Stryker in It Strategic Alliance With CMR Surgical - Legal Des
-- **Dexory**: [news] The missing middle in Australian warehouse automation - Logistics Magazine - Aus; [funding] Dexory - 2026 Funding Rounds & List of Investors - Tracxn
-- **Proximie**: [news] Proximie - Connected operating room software - yespress.io
-- **Sees.ai**: [news] Fortinet Sees AI and Post-Quantum Security Fueling Growth, but Upgrades Will Tak
-- **Dogtooth Technologies**: [news] Robotic Harvesting Research to Support Growth in British Tomato Production - Uni
+- **Humanoid**: [paper] MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Mo; [paper] URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes; [paper] Accuracy within a Millisecond: Hybrid Memory-Based and Neural Next-Token Predict
+- **Oxa**: [funding] Oxa Receives Investment From Verdane - FinSMEs; [funding] Verdane joins Oxa cap table via bp stake buy, after $103M Series D - Dealroom; [news] Oxa Welcomes Specialist Growth Investor Verdane as Shareholder as It Continues R
+- **Ocado Technology**: [news] A retail technology tsunami is about to hit the grocery sector as Amazon, Walmar; [news] Ocado Group and M&S shake hands on new Merseyside CFC: last week’s biggest retai; [funding] M&S and Ocado strike new partnership after ending £190m payment dispute - Andove
+- **Helsing UK**: [news] Germany's Helsing to supply Ukraine with 6,000 drones, Sueddeutsche reports - Ya; [news] German brigade in Lithuania to get thousands of HX-2 attack drones - The Defence; [news] Helsing wins first U.S. production deal for HX-2 strike drones - The Defence Blo
+- **Wayve**: [news] Wayve — 2026 Year in Review - eletric-vehicles.com; [launch] Wayve, Stellantis, and NVIDIA Collaborate to Advance Safe and Responsible Autono; [news] Protesters Call For Limits On London Robotaxis - Silicon UK
+- **Dexory**: [news] Scaling intelligence: How new Dexory tools drive data visibility - The Robot Rep; [launch] ODW Logistics deploys Dexory’s inventory scanning robot at Columbus facility - T; [news] Inside Dexory: how its 18 metre robot is transforming warehouse operations - Sta
+- **CMR Surgical**: [funding] CMR Surgical racks up $100 mln Series B - PEI Private Equity
+- **Automata**: [funding] Laboratory Robotics Market to Reach US$5.07 Billion by 2035 as - openPR.com
+- **Sees.ai**: [funding] Super Micro Computer Sees AI Boom Extending Beyond 2027, Backs $72 Billion Reven; [funding] Arista Networks Sees AI Revenue Doubling to $7 Billion in 2027 - TradingView
+- **Kheiron Medical**: [hn] From Portability to Conformance: A New Chapter for Layered Vulkan on Apple
 
 ## Briefs ready
 - Oxa (medium confidence, 2026-10-06)
