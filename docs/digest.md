@@ -1,24 +1,23 @@
-# Signal Desk digest, 2026-12-18
+# Signal Desk digest, 2026-12-21
 
 ## Hot accounts
+- **Wayve** (500): Which UK AI startups raised the most in 2026? Isomorphic Labs, Nscale and Wayve lead (2026-12-21); hiring 30 ML/CV roles: Staff Machine Learning Engineer, Data Curation & Dataset Strategy
 - **Humanoid** (415): Robotics startup Genesis AI raises $500m backed by Nvidia (2026-11-17); hiring 10 ML/CV roles: Senior Dev/ML Ops Engineer
 - **Oxa** (405): Oxa Receives Investment From Verdane (2026-12-18)
-- **Ocado Technology** (400): M&S and Ocado strike new partnership after ending £190m payment dispute (2026-12-11); hiring 3 ML/CV roles: Data Engineer 
-- **Helsing UK** (328): Helsing USA wins DoD contract for HX-2 strike drones (2026-12-09); hiring 10 ML/CV roles: AI Research Engineer - ML & Signal Processing
-- **Wayve** (295): Wayve, Stellantis, and NVIDIA Collaborate to Advance Safe and Responsible Autonomous Vehicle Deployment across France (2026-11-02); hiring 30 ML/CV roles: Staff Machine Learning Engineer, Data Curation & Dataset Strategy
-- **Dexory** (285): Dexory (2026-12-08)
+- **Ocado Technology** (400): Kroger to pay Ocado $350M to shut down three sites (2026-12-19); hiring 3 ML/CV roles: Data Engineer 
+- **Helsing UK** (400): European defence startups raise record $7.4bn, with Helsing taking 24% on its own (2026-12-20); hiring 10 ML/CV roles: AI Research Engineer - ML & Signal Processing
 
 ## New signals since yesterday
-- **Humanoid**: [paper] MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Mo; [paper] URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes; [paper] Accuracy within a Millisecond: Hybrid Memory-Based and Neural Next-Token Predict
-- **Oxa**: [funding] Oxa Receives Investment From Verdane - FinSMEs; [funding] Verdane joins Oxa cap table via bp stake buy, after $103M Series D - Dealroom; [news] Oxa Welcomes Specialist Growth Investor Verdane as Shareholder as It Continues R
-- **Ocado Technology**: [news] A retail technology tsunami is about to hit the grocery sector as Amazon, Walmar; [news] Ocado Group and M&S shake hands on new Merseyside CFC: last week’s biggest retai; [funding] M&S and Ocado strike new partnership after ending £190m payment dispute - Andove
-- **Helsing UK**: [news] Germany's Helsing to supply Ukraine with 6,000 drones, Sueddeutsche reports - Ya; [news] German brigade in Lithuania to get thousands of HX-2 attack drones - The Defence; [news] Helsing wins first U.S. production deal for HX-2 strike drones - The Defence Blo
-- **Wayve**: [news] Wayve — 2026 Year in Review - eletric-vehicles.com; [launch] Wayve, Stellantis, and NVIDIA Collaborate to Advance Safe and Responsible Autono; [news] Protesters Call For Limits On London Robotaxis - Silicon UK
-- **Dexory**: [news] Scaling intelligence: How new Dexory tools drive data visibility - The Robot Rep; [launch] ODW Logistics deploys Dexory’s inventory scanning robot at Columbus facility - T; [news] Inside Dexory: how its 18 metre robot is transforming warehouse operations - Sta
-- **CMR Surgical**: [funding] CMR Surgical racks up $100 mln Series B - PEI Private Equity
-- **Automata**: [funding] Laboratory Robotics Market to Reach US$5.07 Billion by 2035 as - openPR.com
-- **Sees.ai**: [funding] Super Micro Computer Sees AI Boom Extending Beyond 2027, Backs $72 Billion Reven; [funding] Arista Networks Sees AI Revenue Doubling to $7 Billion in 2027 - TradingView
-- **Kheiron Medical**: [hn] From Portability to Conformance: A New Chapter for Layered Vulkan on Apple
+- **Wayve**: [funding] Which UK AI startups raised the most in 2026? Isomorphic Labs, Nscale and Wayve ; [news] Stellantis And Wayve Take Hands-Free Driving Tech To Turin - MoparInsiders; [news] Wayve and Valeo Build the L2++ Stack OEMs Can’t Ignore - The Futurum Group
+- **Humanoid**: [paper] Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis; [paper] Equipment-Aware Whole-Body Learning for Humanoid Maneuvering of Nonholonomic Whe; [paper] PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose
+- **Oxa**: [news] Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification - E; [news] Oxa NexSys: TÜV SÜD certifies autonomous vehicle safety - KarloBag.eu; [news] Oxa Adds Verdane As Shareholder To Scale Physical AI Autonomous Vehicles - Pulse
+- **Ocado Technology**: [news] Top 10 automated warehouse developments of December 2025 - The Robot Report; [funding] Kroger to pay Ocado $350M to shut down three sites - The Robot Report; [launch] Ocado to launch AI-powered Ocado IQ software at MODEX - The Robot Report
+- **Helsing UK**: [funding] European defence startups raise record $7.4bn, with Helsing taking 24% on its ow; [news] Germany's Helsing to supply Ukraine with 6,000 drones, Sueddeutsche reports - Re; [news] Germany’s Helsing to supply Ukraine with 6,000 drones - Cyprus Mail
+- **Dexory**: [news] Dexory partners with Körber to provide visibility into warehouse operations - Th; [news] Dexory's inventory robot passes GXO's pilot program - The Robot Report
+- **CMR Surgical**: [launch] Cambridge MC launches ‘ScaleUp Thursdays’ to support Cambridge’s business growth
+- **Extend Robotics**: [launch] Kia to Unveil Vision for Future Mobility at CES 2027 - www.aap.com.au
+- **Proximie**: [news] No Longer Operating Alone: Proximie and the Future of Care - Technology Magazine
+- **Dogtooth Technologies**: [hn] Why Elon Musk switched Starship from carbon fiber to stainless steel; [news] UK project targets robotic harvesting of on-the-vine tomatoes - FreshPlaza; [hn] mRNA vaccine targeting tick proteins induces tick resistance in guinea pigs
 
 ## Briefs ready
 - Oxa (medium confidence, 2026-10-06)
